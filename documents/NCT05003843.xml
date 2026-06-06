@@ -1,0 +1,625 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05003843</url>
+  </required_header>
+  <id_info>
+    <org_study_id>19458</org_study_id>
+    <nct_id>NCT05003843</nct_id>
+  </id_info>
+  <brief_title>BOLT: Study of the Indigo® Aspiration System When Used in Patients With Deep Vein Thrombosis</brief_title>
+  <official_title>BOLT: A Prospective, Multicenter Study of Patients With Deep Vein Thrombosis to Evaluate the Safety and Efficacy of the Indigo® Aspiration System</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Penumbra Inc.</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Penumbra Inc.</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The objective of this study is to demonstrate the safety and efficacy of the Indigo&#xD;
+      Aspiration system for percutaneous mechanical thrombectomy in a population presenting with&#xD;
+      obstruction due to deep vein thrombosis (DVT) who are eligible for treatment.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">September 30, 2021</start_date>
+  <completion_date type="Anticipated">February 2027</completion_date>
+  <primary_completion_date type="Anticipated">December 2025</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Composite of Major Adverse Events</measure>
+    <time_frame>48 Hours Post-Procedure</time_frame>
+    <description>Device related death, major bleeding, new symptomatic pulmonary embolism or re-thrombosis of the target venous segment and serious device related events</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Change in Marder Score</measure>
+    <time_frame>Index Procedure</time_frame>
+    <description>Complete or near complete (75% or greater) reduction of venous thrombus from the target venous segment as measured by Marder Score pre- to post-procedure&#xD;
+The Marder Score ranges from 0 to 24, with higher scores being worse.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Composite of Major Adverse Events</measure>
+    <time_frame>30 Days Post-Procedure</time_frame>
+    <description>A composite of death, major bleeding, new symptomatic pulmonary embolism or re-thrombus of the target venous segment</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Device Related Adverse Events</measure>
+    <time_frame>24 Months</time_frame>
+    <description>Proportion of participants with device related adverse events</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Villalta Scale</measure>
+    <time_frame>24 Months</time_frame>
+    <description>Villalta scores reported at baseline, 30 days, 180 days, 12 months, and 24 months&#xD;
+Villalta score ranges from 0 (no post thrombotic syndrome) to 33 (severe post thrombotic syndrome), with higher scores being worse.</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Anticipated">290</enrollment>
+  <condition>Deep Vein Thrombosis</condition>
+  <condition>DVT</condition>
+  <arm_group>
+    <arm_group_label>Single Arm</arm_group_label>
+    <arm_group_type>Other</arm_group_type>
+    <description>Use of Indigo Aspiration System in patients with obstruction due to DVT</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Indigo Aspiration System</intervention_name>
+    <description>Indigo Aspiration System</description>
+    <arm_group_label>Single Arm</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Unilateral lower extremity DVT occlusion involving iliac and/or common femoral veins&#xD;
+             with up to 2 cm extension in the inferior vena cava (IVC) or femoral in combination&#xD;
+             with iliac veins, including patients with extension of clot into the contralateral&#xD;
+             common iliac vein&#xD;
+&#xD;
+          -  Acute thrombotic or thromboembolic occlusion with symptom duration of 14 days or less&#xD;
+             at presentation&#xD;
+&#xD;
+          -  Frontline treatment with Indigo Aspiration System in the target venous segment per&#xD;
+             Investigator decision&#xD;
+&#xD;
+          -  Patient is ≥18 years of age&#xD;
+&#xD;
+          -  Informed consent is obtained per Institutional Review Board requirements&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Contraindication to systemic or therapeutic doses of anticoagulants&#xD;
+&#xD;
+          -  Contraindication to iodinated contrast venography that cannot be adequately&#xD;
+             premedicated&#xD;
+&#xD;
+          -  Complete infrarenal IVC occlusion&#xD;
+&#xD;
+          -  In the index leg: prior DVT&#xD;
+&#xD;
+          -  Prior stent in target venous segment&#xD;
+&#xD;
+          -  Treatment of index DVT with thrombolytics within 14 days prior to index procedure&#xD;
+&#xD;
+          -  Pulmonary embolism (PE) defined as either high (systolic blood pressure &lt; 90 mmHg&#xD;
+             and/or patient on IV vasoactive medication to support blood pressure), or intermediate&#xD;
+             high-risk PE, as defined by the European Society Guideline on management of PE. Low&#xD;
+             risk PE and/or intermediate low risk PE can be enrolled.&#xD;
+&#xD;
+          -  Known coagulation disorders both acquired (e.g., Heparin Induced Thrombocytopenia,&#xD;
+             etc.) or genetic (e.g., Factor V Leiden, etc.), thrombophilia, or hypercoagulable&#xD;
+             state&#xD;
+&#xD;
+          -  Pregnant patients&#xD;
+&#xD;
+          -  Life expectancy &lt;1 year due to comorbidities&#xD;
+&#xD;
+          -  Active cancer: metastatic, progressive, or treated with chemotherapy or radiation&#xD;
+             therapy in the last 6 months, with the exception of patients with non-melanoma primary&#xD;
+             skin cancers&#xD;
+&#xD;
+          -  Current participation in another investigational drug or device study that may&#xD;
+             confound the results of this study. Studies requiring extended follow-up for products&#xD;
+             that were investigational but have since become commercially available are not&#xD;
+             considered investigational studies.&#xD;
+&#xD;
+          -  Other medical, behavioral, or psychological conditions that, in the opinion of the&#xD;
+             Investigator, precludes the patient from appropriate consent, could limit the&#xD;
+             patient's ability to participate in the study, including compliance with follow-up&#xD;
+             requirements, or that could impact the scientific integrity of the study&#xD;
+&#xD;
+          -  Pre-existing malpositioned stent(s) that obstructs the ostium of the index iliac vein&#xD;
+             and contacts the vena cava wall as demonstrated by venography prior to the index&#xD;
+             procedure&#xD;
+&#xD;
+          -  Congenital anatomic anomalies of the IVC or iliac veins&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_contact>
+    <last_name>Aisha Pascua</last_name>
+    <phone>+1 415-601-9561</phone>
+    <email>apascua@penumbrainc.com</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Erin Archard</last_name>
+    <phone>+1 802-377-9715</phone>
+    <email>earchard@penumbrainc.com</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Sharp Grossmont</name>
+      <address>
+        <city>La Mesa</city>
+        <state>California</state>
+        <zip>91942</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>UCLA</name>
+      <address>
+        <city>Los Angeles</city>
+        <state>California</state>
+        <zip>90095</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Christiana Care</name>
+      <address>
+        <city>Newark</city>
+        <state>Delaware</state>
+        <zip>19713</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>MedStar Washington</name>
+      <address>
+        <city>Washington</city>
+        <state>District of Columbia</state>
+        <zip>20010</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Memorial Jacksonville</name>
+      <address>
+        <city>Jacksonville</city>
+        <state>Florida</state>
+        <zip>32216</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Radiology and Imaging Specialists</name>
+      <address>
+        <city>Lakeland</city>
+        <state>Florida</state>
+        <zip>33805</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Mount Sinai Miami</name>
+      <address>
+        <city>Miami Beach</city>
+        <state>Florida</state>
+        <zip>33140</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Baptist of Miami</name>
+      <address>
+        <city>Miami</city>
+        <state>Florida</state>
+        <zip>33176</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Sarasota Memorial</name>
+      <address>
+        <city>Sarasota</city>
+        <state>Florida</state>
+        <zip>34239</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Memorial Hospital Belleville</name>
+      <address>
+        <city>Belleville</city>
+        <state>Illinois</state>
+        <zip>62226</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Northwestern Memorial</name>
+      <address>
+        <city>Chicago</city>
+        <state>Illinois</state>
+        <zip>60611</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Rush University Medical Center</name>
+      <address>
+        <city>Chicago</city>
+        <state>Illinois</state>
+        <zip>60612</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>St. Vincent</name>
+      <address>
+        <city>Indianapolis</city>
+        <state>Indiana</state>
+        <zip>46260</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Indiana University Health</name>
+      <address>
+        <city>Indianapolis</city>
+        <state>Indiana</state>
+        <zip>46290</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>University of Kentucky</name>
+      <address>
+        <city>Lexington</city>
+        <state>Kentucky</state>
+        <zip>40506</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>LSU Hospital Shreveport</name>
+      <address>
+        <city>Shreveport</city>
+        <state>Louisiana</state>
+        <zip>71103</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>UMass Memorial Medical Center</name>
+      <address>
+        <city>Worcester</city>
+        <state>Massachusetts</state>
+        <zip>01655</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>University of Michigan</name>
+      <address>
+        <city>Ann Arbor</city>
+        <state>Michigan</state>
+        <zip>48109</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>St. Joseph Mercy Ann Arbor Hospital</name>
+      <address>
+        <city>Ann Arbor</city>
+        <state>Michigan</state>
+        <zip>48197</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Jewish Barnes Hospital</name>
+      <address>
+        <city>Saint Louis</city>
+        <state>Missouri</state>
+        <zip>63110</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Nebraska Methodist</name>
+      <address>
+        <city>Omaha</city>
+        <state>Nebraska</state>
+        <zip>68118</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Hackensack Medical Center</name>
+      <address>
+        <city>Hackensack</city>
+        <state>New Jersey</state>
+        <zip>07601</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Lovelace Heart</name>
+      <address>
+        <city>Albuquerque</city>
+        <state>New Mexico</state>
+        <zip>87102</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Weill Cornell Medicine</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10021</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Mount Sinai NY</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10029</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Lenox Hill Hospital</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10075</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>NYU</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>11220</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Stony Brook University</name>
+      <address>
+        <city>Stony Brook</city>
+        <state>New York</state>
+        <zip>11794</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>NC Heart and Vascular Research</name>
+      <address>
+        <city>Raleigh</city>
+        <state>North Carolina</state>
+        <zip>27607</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Christ Cincinnati</name>
+      <address>
+        <city>Cincinnati</city>
+        <state>Ohio</state>
+        <zip>45219</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>TriHealth</name>
+      <address>
+        <city>Cincinnati</city>
+        <state>Ohio</state>
+        <zip>45242</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>UPenn</name>
+      <address>
+        <city>Philadelphia</city>
+        <state>Pennsylvania</state>
+        <zip>19104</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>MUSC</name>
+      <address>
+        <city>Charleston</city>
+        <state>South Carolina</state>
+        <zip>29425</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Holston Valley Medical</name>
+      <address>
+        <city>Kingsport</city>
+        <state>Tennessee</state>
+        <zip>37660</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>BUMC - Dallas (Scott &amp; White)</name>
+      <address>
+        <city>Dallas</city>
+        <state>Texas</state>
+        <zip>75246</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>Sentara</name>
+      <address>
+        <city>Norfolk</city>
+        <state>Virginia</state>
+        <zip>23507</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>May 2023</verification_date>
+  <study_first_submitted>August 4, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 4, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 12, 2021</study_first_posted>
+  <last_update_submitted>May 3, 2023</last_update_submitted>
+  <last_update_submitted_qc>May 3, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">May 6, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Thrombosis</mesh_term>
+    <mesh_term>Venous Thrombosis</mesh_term>
+  </condition_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

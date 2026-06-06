@@ -1,0 +1,673 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05000164</url>
+  </required_header>
+  <id_info>
+    <org_study_id>CR-6383</org_study_id>
+    <nct_id>NCT05000164</nct_id>
+  </id_info>
+  <brief_title>Evaluation of Visual Acuity With a Reusable Toric Multifocal Contact Lens</brief_title>
+  <official_title>Evaluation of Visual Acuity With a Reusable Toric Multifocal Contact Lens</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Johnson &amp; Johnson Vision Care, Inc.</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Johnson &amp; Johnson Vision Care, Inc.</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+    <is_us_export>Yes</is_us_export>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The study is a bilateral, single-masked, single-arm, 4-visit dispensing study evaluating the&#xD;
+      visual performance of the study lenses.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      The study is a bilateral, single-masked, single-arm, 4-visit dispensing study evaluating the&#xD;
+      visual performance of the study lenses.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">August 2, 2021</start_date>
+  <completion_date type="Actual">January 13, 2022</completion_date>
+  <primary_completion_date type="Actual">January 13, 2022</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+    <masking_description>Subjects will be unaware of the identity of the investigational product to help reduce potential bias</masking_description>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Binocular High Luminance High Contrast logMAR Visual Acuity</measure>
+    <time_frame>4-Week Follow-up</time_frame>
+    <description>Binocular visual acuity was measured on a logMAR (Logarithm of Minimal Angle of Resolution) scale under high luminance high contrast condition. At distance (4 meters), VA is assessed using ETDRS (Early Treatment Diabetic Retinopathy Study) charts; while near (40 cm) and intermediate (64 cm) assessments were made using reduced Guillon-Poling charts. Letter-by-letter results calculated the visual performance score for each chart read. LogMAR scores closer to zero, or below zero, indicate a better visual acuity. A logMAR visual performance score of 0.0 is equivalent to Snellen visual acuity of 20/20.</description>
+  </primary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Actual">75</enrollment>
+  <condition>Visual Acuity</condition>
+  <arm_group>
+    <arm_group_label>Market Product</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Eligible subjects will be dispensed the study lenses in a bilateral fashion and will be in the treatment for approximately 5 weeks.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Bausch + Lomb Ultra® Multifocal for Astigmatism</intervention_name>
+    <description>Study Lens</description>
+    <arm_group_label>Market Product</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Potential subjects must satisfy all of the following criteria to be enrolled in the&#xD;
+             study:&#xD;
+&#xD;
+               1. Read, understand, and sign the STATEMENT OF INFORMED CONSENT and receive a fully&#xD;
+                  executed copy of the form.&#xD;
+&#xD;
+               2. Appear able and willing to adhere to the instructions set forth in this clinical&#xD;
+                  protocol.&#xD;
+&#xD;
+               3. Be at least 40 and not more than 70 years of age at the time of screening.&#xD;
+&#xD;
+               4. Own a wearable pair of spectacles if required for their distance vision.&#xD;
+&#xD;
+               5. Be an adapted soft contact lens wearer in both eyes (i.e. has worn lenses a&#xD;
+                  minimum of 2 days per week for at least 8 hours per wear day, for the past&#xD;
+                  month).&#xD;
+&#xD;
+               6. Be an existing wearer of a presbyopic contact lens correction (e.g., reading&#xD;
+                  spectacles over contact lenses, multifocal or monovision contact lenses, etc.) or&#xD;
+                  respond positively to at least one symptom on the &quot;Presbyopic Symptoms&#xD;
+                  Questionnaire&quot;.&#xD;
+&#xD;
+               7. Have distance spherical component of refraction in the range of either -1.25 D to&#xD;
+                  -3.75 D or +1.25 to +3.75 D in each eye.&#xD;
+&#xD;
+               8. Have refractive cylinder in the range of -0.75 D to -1.75 D in each eye, with&#xD;
+                  their cylinder axis 90°±25°.&#xD;
+&#xD;
+               9. Have near ADD power requirement in the range of +0.75 D to +2.50 D in each eye.&#xD;
+&#xD;
+              10. Have best corrected distance visual acuity of 20/20-3 or better in each eye.&#xD;
+&#xD;
+                  Exclusion Criteria:&#xD;
+&#xD;
+          -  The subject must not:&#xD;
+&#xD;
+               1. Be currently pregnant or lactating.&#xD;
+&#xD;
+               2. Have any active or ongoing ocular or systemic allergies that may interfere with&#xD;
+                  contact lens wear.&#xD;
+&#xD;
+               3. Have any active or ongoing systemic disease, autoimmune disease, or use of&#xD;
+                  medication, which may interfere with contact lens wear. This may include, but not&#xD;
+                  be limited to, diabetes, hyperthyroidism, Sjögren's syndrome, xerophthalmia, acne&#xD;
+                  rosacea, Stevens- Johnson syndrome, and immunosuppressive diseases or any&#xD;
+                  infectious diseases (e.g. hepatitis, tuberculosis).&#xD;
+&#xD;
+               4. Use systemic medications that may interfere with contact lens wear or cause&#xD;
+                  blurred vision. See section 9.1 for additional details regarding excluded&#xD;
+                  systemic medications.&#xD;
+&#xD;
+               5. Currently use ocular medication with the exception of rewetting drops.&#xD;
+&#xD;
+               6. Have any known hypersensitivity or allergic reaction to single use preservative&#xD;
+                  free rewetting drops, sodium fluorescein, or Biotrue® multipurpose solution.&#xD;
+&#xD;
+               7. Have any previous, or planned, ocular or intraocular surgery (e.g. radial&#xD;
+                  keratotomy, PRK, LASIK, lid procedures, cataract surgery, retinal surgery, etc.).&#xD;
+&#xD;
+               8. Have a history of amblyopia or strabismus.&#xD;
+&#xD;
+               9. Have a history of herpetic keratitis.&#xD;
+&#xD;
+              10. Have a history of irregular cornea.&#xD;
+&#xD;
+              11. Have a history of pathological dry eye.&#xD;
+&#xD;
+              12. Have participated in any contact lens or lens care product clinical trial within&#xD;
+                  14 days prior to study enrollment.&#xD;
+&#xD;
+              13. Be an employee or immediate family member of an employee of clinical site (e.g.,&#xD;
+                  Investigator, Coordinator, Technician).&#xD;
+&#xD;
+              14. Have clinically significant (Grade 2 or greater) corneal edema, corneal&#xD;
+                  vascularization, corneal staining, tarsal abnormalities or bulbar injection, or&#xD;
+                  any other corneal or ocular abnormalities which would contraindicate contact lens&#xD;
+                  wear.&#xD;
+&#xD;
+              15. Have entropion, ectropion, chalazia, recurrent styes, glaucoma, history of&#xD;
+                  recurrent corneal erosions.&#xD;
+&#xD;
+              16. Have any current ocular infection or inflammation.&#xD;
+&#xD;
+              17. Have any current ocular abnormality that may interfere with contact lens wear.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>40 Years</minimum_age>
+    <maximum_age>70 Years</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Johnson &amp; Johnson Vision Care, Inc. Clinical Trial</last_name>
+    <role>Study Director</role>
+    <affiliation>Johnson &amp; Johnson Vision Care, Inc.</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Vue Optical Boutique</name>
+      <address>
+        <city>Jacksonville</city>
+        <state>Florida</state>
+        <zip>32205</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Stam &amp; Associates Eye Care</name>
+      <address>
+        <city>Jacksonville</city>
+        <state>Florida</state>
+        <zip>32256</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>VRC-East</name>
+      <address>
+        <city>Jacksonville</city>
+        <state>Florida</state>
+        <zip>32256</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Maitland Vision Center</name>
+      <address>
+        <city>Maitland</city>
+        <state>Florida</state>
+        <zip>32751</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>The Eyecare Studio</name>
+      <address>
+        <city>Decatur</city>
+        <state>Georgia</state>
+        <zip>13850</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Ctr For Opht and Vision Rsrch At Eye Associates Of New York</name>
+      <address>
+        <city>Manhattan</city>
+        <state>New York</state>
+        <zip>10222</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Sacco Eye Group</name>
+      <address>
+        <city>Vestal</city>
+        <state>New York</state>
+        <zip>13850</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Vision Boutique</name>
+      <address>
+        <city>Houston</city>
+        <state>Texas</state>
+        <zip>77005</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Botetourt Eyecare LLC</name>
+      <address>
+        <city>Salem</city>
+        <state>Virginia</state>
+        <zip>24153</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>January 2023</verification_date>
+  <study_first_submitted>August 3, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 3, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2021</study_first_posted>
+  <results_first_submitted>December 12, 2022</results_first_submitted>
+  <results_first_submitted_qc>January 5, 2023</results_first_submitted_qc>
+  <results_first_posted type="Actual">January 23, 2023</results_first_posted>
+  <last_update_submitted>January 5, 2023</last_update_submitted>
+  <last_update_submitted_qc>January 5, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">January 23, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>Johnson &amp; Johnson Medical Device Companies have an agreement with the Yale Open Data Access (YODA) to serve as the independent review panel for evaluation of requests for clinical study reports and participant level data from investigators and physicians for scientific research that will advance medical knowledge and public health. Requests for access to the study data can be submitted through the YODA Project site at http://yoda.yale.edu</ipd_description>
+    <ipd_url>http://yoda.yale.edu</ipd_url>
+  </patient_data>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Study Protocol and Statistical Analysis Plan</document_type>
+      <document_has_protocol>Yes</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>Yes</document_has_sap>
+      <document_date>October 29, 2021</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/64/NCT05000164/Prot_SAP_001.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+
+  <clinical_results>
+
+    <participant_flow>
+      <recruitment_details>A total of 75 subjects were enrolled into this study. Of those enrolled, 72 were dispensed a study lens, while 3 subjects failed to meet all eligibility criteria. Of those dispensed, 62 subjects completed, and 10 subjects discontinued from the study.</recruitment_details>
+      <group_list>
+        <group group_id="P1">
+          <title>Samfilcon A</title>
+          <description>Subjects that were dispensed the study lens.</description>
+        </group>
+      </group_list>
+      <period_list>
+        <period>
+          <title>Overall Study</title>
+          <milestone_list>
+            <milestone>
+              <title>STARTED</title>
+              <participants_list>
+                <participants group_id="P1" count="72"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="62"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>NOT COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="10"/>
+              </participants_list>
+            </milestone>
+          </milestone_list>
+          <drop_withdraw_reason_list>
+            <drop_withdraw_reason>
+              <title>Adverse Event</title>
+              <participants_list>
+                <participants group_id="P1" count="1"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Unsatisfactory Visual Response due to Test Article</title>
+              <participants_list>
+                <participants group_id="P1" count="1"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Lens Discomfort</title>
+              <participants_list>
+                <participants group_id="P1" count="3"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Withdrew Consent during Study</title>
+              <participants_list>
+                <participants group_id="P1" count="2"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Subject Withdrawn by PI</title>
+              <participants_list>
+                <participants group_id="P1" count="2"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Other Fractured Test Article</title>
+              <participants_list>
+                <participants group_id="P1" count="1"/>
+              </participants_list>
+            </drop_withdraw_reason>
+          </drop_withdraw_reason_list>
+        </period>
+      </period_list>
+    </participant_flow>
+
+    <baseline>
+      <population>All subjects dispensed a study lens.</population>
+      <group_list>
+        <group group_id="B1">
+          <title>Samfilcon A</title>
+          <description>Subjects that were dispensed the study lens.</description>
+        </group>
+      </group_list>
+      <analyzed_list>
+        <analyzed>
+          <units>Participants</units>
+          <scope>Overall</scope>
+          <count_list>
+            <count group_id="B1" value="72"/>
+          </count_list>
+        </analyzed>
+      </analyzed_list>
+      <measure_list>
+        <measure>
+          <title>Age</title>
+          <units>Years</units>
+          <param>Mean</param>
+          <dispersion>Standard Deviation</dispersion>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="53.4" spread="8.04"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Sex: Female, Male</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Female</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="47"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Male</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="25"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Race/Ethnicity, Customized</title>
+          <units>Participants</units>
+          <param>Number</param>
+          <class_list>
+            <class>
+              <title>Asian</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="3"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Black or African American</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="10"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Native Hawaiian or Other Pacific Islander</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="1"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>White</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="58"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Region of Enrollment</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <title>United States</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="72"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </measure_list>
+    </baseline>
+
+    <outcome_list>
+      <outcome>
+        <type>Primary</type>
+        <title>Binocular High Luminance High Contrast logMAR Visual Acuity</title>
+        <description>Binocular visual acuity was measured on a logMAR (Logarithm of Minimal Angle of Resolution) scale under high luminance high contrast condition. At distance (4 meters), VA is assessed using ETDRS (Early Treatment Diabetic Retinopathy Study) charts; while near (40 cm) and intermediate (64 cm) assessments were made using reduced Guillon-Poling charts. Letter-by-letter results calculated the visual performance score for each chart read. LogMAR scores closer to zero, or below zero, indicate a better visual acuity. A logMAR visual performance score of 0.0 is equivalent to Snellen visual acuity of 20/20.</description>
+        <time_frame>4-Week Follow-up</time_frame>
+        <population>All completed subjects.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>Samfilcon A</title>
+            <description>All subjects dispensed the study lens.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Binocular High Luminance High Contrast logMAR Visual Acuity</title>
+          <description>Binocular visual acuity was measured on a logMAR (Logarithm of Minimal Angle of Resolution) scale under high luminance high contrast condition. At distance (4 meters), VA is assessed using ETDRS (Early Treatment Diabetic Retinopathy Study) charts; while near (40 cm) and intermediate (64 cm) assessments were made using reduced Guillon-Poling charts. Letter-by-letter results calculated the visual performance score for each chart read. LogMAR scores closer to zero, or below zero, indicate a better visual acuity. A logMAR visual performance score of 0.0 is equivalent to Snellen visual acuity of 20/20.</description>
+          <population>All completed subjects.</population>
+          <units>LogMAR</units>
+          <param>Mean</param>
+          <dispersion>Standard Deviation</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="62"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <title>Distance (4m)</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="-0.13" spread="0.097"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Intermediate (64cm)</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="-0.02" spread="0.115"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Near (40cm)</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="0.09" spread="0.139"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <analysis_list>
+          <analysis>
+            <group_id_list>
+              <group_id>O1</group_id>
+            </group_id_list>
+            <groups_desc>Distance (4m)</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <param_type>Least-square Mean</param_type>
+            <param_value>-0.12</param_value>
+            <dispersion_type>Standard Error of the Mean</dispersion_type>
+            <dispersion_value>0.020</dispersion_value>
+            <ci_percent>95</ci_percent>
+            <ci_n_sides>2-Sided</ci_n_sides>
+            <ci_lower_limit>-0.17</ci_lower_limit>
+            <ci_upper_limit>-0.07</ci_upper_limit>
+            <estimate_desc>The upper limit of each 95% confidence interval was compared to 0.0 logMAR for distance.</estimate_desc>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O1</group_id>
+            </group_id_list>
+            <groups_desc>Intermediate (64cm)</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <param_type>Least-square Mean</param_type>
+            <param_value>-0.01</param_value>
+            <dispersion_type>Standard Error of the Mean</dispersion_type>
+            <dispersion_value>0.022</dispersion_value>
+            <ci_percent>95</ci_percent>
+            <ci_n_sides>2-Sided</ci_n_sides>
+            <ci_lower_limit>-0.06</ci_lower_limit>
+            <ci_upper_limit>0.04</ci_upper_limit>
+            <estimate_desc>The upper limit of each 95% confidence interval was compared to 0.17 logMAR for intermediate.</estimate_desc>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O1</group_id>
+            </group_id_list>
+            <groups_desc>Near (40cm)</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <param_type>Least-square Mean</param_type>
+            <param_value>0.09</param_value>
+            <dispersion_type>Standard Error of the Mean</dispersion_type>
+            <dispersion_value>0.024</dispersion_value>
+            <ci_percent>95</ci_percent>
+            <ci_n_sides>2-Sided</ci_n_sides>
+            <ci_lower_limit>0.04</ci_lower_limit>
+            <ci_upper_limit>0.15</ci_upper_limit>
+            <estimate_desc>The upper limit of each 95% confidence interval was compared to 0.17 logMAR for near.</estimate_desc>
+          </analysis>
+        </analysis_list>
+      </outcome>
+    </outcome_list>
+
+    <reported_events>
+      <time_frame>Throughout the duration of the study; approximately 1 month per subject.</time_frame>
+      <group_list>
+        <group group_id="E1">
+          <title>Samfilcon A</title>
+          <description>Subjects dispensed the study lens.</description>
+        </group>
+      </group_list>
+      <serious_events>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, all-cause mortality</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="72"/>
+              </event>
+              <event>
+                <sub_title>Total, serious adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="72"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </serious_events>
+      <other_events>
+        <frequency_threshold>5</frequency_threshold>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, other adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="72"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </other_events>
+    </reported_events>
+
+    <certain_agreements>
+      <pi_employee>Principal Investigators are NOT employed by the organization sponsoring the study.</pi_employee>
+      <restrictive_agreement>The only disclosure restriction on the PI is that the sponsor can review results communications prior to public release and can embargo communications regarding trial results for a period that is more than 60 days but less than or equal to 180 days. The sponsor cannot require changes to the communication and cannot extend the embargo.</restrictive_agreement>
+    </certain_agreements>
+    <point_of_contact>
+      <name_or_title>Ross Franklin, BAppSc-Optom</name_or_title>
+      <organization>Johnson &amp; Johnson Vision Care (JJVC)</organization>
+      <phone>1-800-843-2020</phone>
+      <email>RFRANKL1@its.jnj.com</email>
+    </point_of_contact>
+  </clinical_results>
+</clinical_study>
+

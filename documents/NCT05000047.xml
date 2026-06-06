@@ -1,0 +1,831 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05000047</url>
+  </required_header>
+  <id_info>
+    <org_study_id>SRF-371</org_study_id>
+    <nct_id>NCT05000047</nct_id>
+  </id_info>
+  <brief_title>Clinical Performance Evaluation of 3D Ear Canal Scanning Technology</brief_title>
+  <official_title>3D Ear Scanner-Workflow Timing and Preferences Compared to Traditional Silicone Earmold Impressions</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Sonova AG</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Sonova AG</source>
+  <oversight_info>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Study participants will undergo ear canal impressions in a standard of care protocol&#xD;
+      utilizing two methodologies: 3D ear scanning using a commercially-available ear scanning&#xD;
+      device, and conventional silicone impression material. The elapsed time of each procedure&#xD;
+      will be captured for each participant, and the average duration of the two methodologies will&#xD;
+      be compared.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">May 17, 2021</start_date>
+  <completion_date type="Actual">July 15, 2021</completion_date>
+  <primary_completion_date type="Actual">June 30, 2021</primary_completion_date>
+  <study_type>Observational</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <observational_model>Cohort</observational_model>
+    <time_perspective>Cross-Sectional</time_perspective>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Elapsed Time in Minutes to Complete Ear Impressions</measure>
+    <time_frame>Day one</time_frame>
+    <description>The total time in minutes, required to complete each impression methodology according to a standard of care procedure. For the silicone impressions, time was started after otoscopy and cerumen management, and just before prepping and placing the otoblocks. The timer stopped after the audiologist was satisfied with both impressions and placed them in box. For the ear scan, time was started after otoscopy, and just before prepping the headset and hand-held scanner. The timer stopped after the 3D scan was reviewed for each ear and audiologist satisfied with result.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Subjective Feedback of Overall Experience of Both Ear Impression Procedures</measure>
+    <time_frame>Day one</time_frame>
+    <description>Each participant answered the question &quot;How do you rate your experience of the recently performed ear canal impression/scanning?&quot; after each procedure. Participants rated their overall experience on a scale from 1 (worst) to 5 (best).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Subjective Feedback, Pleasantness of Experience</measure>
+    <time_frame>Day one</time_frame>
+    <description>Each participant answered the question &quot;How pleasant do you rate the impression/scanning procedure?&quot; after each procedure. Participants rated the the pleasantness on a scale from 1 (very pleasant) to 5 (very unpleasant).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Subjective Feedback on the Perceived Improvement of Actual Device Fitting Using Each Impression Procedure Compared to a Non-custom Hearing Aid Fitting</measure>
+    <time_frame>Day one</time_frame>
+    <description>Each participant answered the question at the end of each procedure- &quot;Compared to a non-custom fitting, do you feel that the method of impression/scanning improves the hearing aid process for you?&quot;, and rated on a scale from 1 (very improved) to 5 (much worse).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Clinician Subjective Rating of Ease of Procedure on a Scale From 1 (Not at All Easy) to 10 (Most Ease)</measure>
+    <time_frame>Day 1</time_frame>
+    <description>Clinicians answered a question after each procedure on each participant- &quot;How easy was it to perform the procedure? on a scale from 1 (not at all easy) to 10(most ease).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Clinician Subjective Rating of Individual Potential for Improvement When Performing Each Procedure 1 (no Potential for Improvement) to 3 (a Lot of Potential for Improvement)</measure>
+    <time_frame>Day 1</time_frame>
+    <description>Clinicians answered a question after each procedure on each participant they saw- &quot;Do you feel like there was any potential for improvement when performing this procedure?&quot;. Each clinician rated their own potential for improvement on a scale from 1(no potential for improvement, clinician was very satisfied with impression) to 3 (a lot of potential for improvement, clinician felt impression was inferior).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Clinician Subjective Rating of Individual Confidence That Method of Impression Will Yield a Quality Custom Product for the Participant on a Scale From 1 (Not at All Confident) to 3 (Very Confident).</measure>
+    <time_frame>Day 1</time_frame>
+    <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How confident are you that the method of impression/scanning will yield a quality custom product?&quot; on a scale from 1 (not at all confident) to 3 (very confident).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Clinician Subjective Rating of Overall Experience of Each Procedure.</measure>
+    <time_frame>Day 1</time_frame>
+    <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How would you rate the overall experience of performing this procedure?&quot; using a scale from 1 (worst) to 5 (best).</description>
+  </secondary_outcome>
+  <number_of_groups>1</number_of_groups>
+  <enrollment type="Actual">30</enrollment>
+  <condition>Ear Mold Impression Procedure</condition>
+  <arm_group>
+    <arm_group_label>All participants</arm_group_label>
+    <description>All study participants who have bilateral earmold impressions completed using both a 3D ear scanner and the conventional procedure using silicone impression material.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>3D ear scanner</intervention_name>
+    <description>A commercially-available ear scanning device used according to standard of care. A hand-held device is used and is considered less invasive than conventional earmold impressions.</description>
+    <arm_group_label>All participants</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Other</intervention_type>
+    <intervention_name>Conventional silicon ear impressions</intervention_name>
+    <description>A two part silicon impression material that is used to fill the ear and produce a physical cast of the ear canal. The procedure is standard of care.</description>
+    <arm_group_label>All participants</arm_group_label>
+  </intervention>
+  <eligibility>
+    <study_pop>
+      <textblock>
+        Adults with anatomically typical external auditory canals/meatus who have any degree, type,&#xD;
+        and configuration of hearing impairment.&#xD;
+      </textblock>
+    </study_pop>
+    <sampling_method>Probability Sample</sampling_method>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Hearing impairment (any degree, type, and configuration)&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Absent or abnormal external auditory canal and/or external auditory meatus.&#xD;
+&#xD;
+          -  Positive history of external/middle ear surgery.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>100 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Kevin Seitz-Paquette</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Sonova USCS</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Phonak Audiology Research Center</name>
+      <address>
+        <city>Aurora</city>
+        <state>Illinois</state>
+        <zip>60504</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>May 2022</verification_date>
+  <study_first_submitted>June 9, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 10, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2021</study_first_posted>
+  <results_first_submitted>July 4, 2022</results_first_submitted>
+  <results_first_submitted_qc>July 4, 2022</results_first_submitted_qc>
+  <results_first_posted type="Actual">May 6, 2023</results_first_posted>
+  <last_update_submitted>July 4, 2022</last_update_submitted>
+  <last_update_submitted_qc>July 4, 2022</last_update_submitted_qc>
+  <last_update_posted type="Actual">May 6, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Silicon</mesh_term>
+  </intervention_browse>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Study Protocol and Statistical Analysis Plan</document_type>
+      <document_has_protocol>Yes</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>Yes</document_has_sap>
+      <document_date>April 1, 2021</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/47/NCT05000047/Prot_SAP_000.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+
+  <clinical_results>
+
+    <participant_flow>
+      <pre_assignment_details>Of 30 enrolled participants, 30 met inclusion criteria and completed the study.</pre_assignment_details>
+      <group_list>
+        <group group_id="P1">
+          <title>All Participants</title>
+          <description>All participants who have bilateral impressions taken with both methodologies.&#xD;
+A commercially-available ear scanning device used according to standard of care. A hand-held device is used and is considered less invasive than conventional earmold impressions.&#xD;
+A two part silicon impression material that is used to fill the ear and produce a physical cast of the ear canal. The procedure is standard of care.</description>
+        </group>
+      </group_list>
+      <period_list>
+        <period>
+          <title>Overall Study</title>
+          <milestone_list>
+            <milestone>
+              <title>STARTED</title>
+              <participants_list>
+                <participants group_id="P1" count="30"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="30"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>NOT COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="0"/>
+              </participants_list>
+            </milestone>
+          </milestone_list>
+        </period>
+      </period_list>
+    </participant_flow>
+
+    <baseline>
+      <group_list>
+        <group group_id="B1">
+          <title>All Participants</title>
+          <description>All participants who have bilateral impressions taken with both methodologies.&#xD;
+A commercially-available ear scanning device used according to standard of care. A hand-held device is used and is considered less invasive than conventional earmold impressions.&#xD;
+Conventional silicon ear impressions: A two part silicon impression material that is used to fill the ear and produce a physical cast of the ear canal. The procedure is standard of care.</description>
+        </group>
+      </group_list>
+      <analyzed_list>
+        <analyzed>
+          <units>Participants</units>
+          <scope>Overall</scope>
+          <count_list>
+            <count group_id="B1" value="30"/>
+          </count_list>
+        </analyzed>
+      </analyzed_list>
+      <measure_list>
+        <measure>
+          <title>Age</title>
+          <description>Age range from 40 to 88 years, with a mean age of 71.4 years.</description>
+          <units>years</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <class_list>
+            <class>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="B1" value="30"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="71.4" lower_limit="40" upper_limit="88"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Sex: Female, Male</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="B1" value="30"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <title>Female</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="15"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Male</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="15"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Race (NIH/OMB)</title>
+          <description>Race and ethnicity information was not collected.</description>
+          <population>Race and ethnicity were not collected on any participants.</population>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="B1" value="0"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <title>American Indian or Alaska Native</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Asian</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Native Hawaiian or Other Pacific Islander</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Black or African American</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>White</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>More than one race</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Unknown or Not Reported</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Region of Enrollment</title>
+          <units>participants</units>
+          <param>Number</param>
+          <class_list>
+            <class>
+              <title>United States</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="B1" value="30"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="30"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </measure_list>
+    </baseline>
+
+    <outcome_list>
+      <outcome>
+        <type>Primary</type>
+        <title>Elapsed Time in Minutes to Complete Ear Impressions</title>
+        <description>The total time in minutes, required to complete each impression methodology according to a standard of care procedure. For the silicone impressions, time was started after otoscopy and cerumen management, and just before prepping and placing the otoblocks. The timer stopped after the audiologist was satisfied with both impressions and placed them in box. For the ear scan, time was started after otoscopy, and just before prepping the headset and hand-held scanner. The timer stopped after the 3D scan was reviewed for each ear and audiologist satisfied with result.</description>
+        <time_frame>Day one</time_frame>
+        <population>All participants who had both impression procedures completed bilaterally.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>Impressions Taken Using 3D Scanner</title>
+            <description>All participants who have bilateral impressions completed via a commercially available 3D ear scanner, which is used according to standard of care.</description>
+          </group>
+          <group group_id="O2">
+            <title>Impressions Taken Using Traditional Silicone Ear Impression Material and Technique</title>
+            <description>All participants who have bilateral conventional silicon ear impressions taken using a two part silicon impression material which fills the ear and produces a physical cast of the ear canal. The procedure is standard of care.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Elapsed Time in Minutes to Complete Ear Impressions</title>
+          <description>The total time in minutes, required to complete each impression methodology according to a standard of care procedure. For the silicone impressions, time was started after otoscopy and cerumen management, and just before prepping and placing the otoblocks. The timer stopped after the audiologist was satisfied with both impressions and placed them in box. For the ear scan, time was started after otoscopy, and just before prepping the headset and hand-held scanner. The timer stopped after the 3D scan was reviewed for each ear and audiologist satisfied with result.</description>
+          <population>All participants who had both impression procedures completed bilaterally.</population>
+          <units>Minutes</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <units_analyzed>ear impressions</units_analyzed>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+            <analyzed>
+              <units>ear impressions</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="60"/>
+                <count group_id="O2" value="60"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="8.15" lower_limit="5.55" upper_limit="14.4"/>
+                    <measurement group_id="O2" value="6.28" lower_limit="5.75" upper_limit="8.73"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Subjective Feedback of Overall Experience of Both Ear Impression Procedures</title>
+        <description>Each participant answered the question &quot;How do you rate your experience of the recently performed ear canal impression/scanning?&quot; after each procedure. Participants rated their overall experience on a scale from 1 (worst) to 5 (best).</description>
+        <time_frame>Day one</time_frame>
+        <population>All participants who have both silicone and scanned ear impressions completed</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All participants who have bilateral impressions completed using a commercially available 3D ear scanner, used according to standard of care.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All participants who have bilateral impressions completed using a two part silicon impression material which fills the ear and produces a physical cast of the ear canal. This procedure is done according to standard of care.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Subjective Feedback of Overall Experience of Both Ear Impression Procedures</title>
+          <description>Each participant answered the question &quot;How do you rate your experience of the recently performed ear canal impression/scanning?&quot; after each procedure. Participants rated their overall experience on a scale from 1 (worst) to 5 (best).</description>
+          <population>All participants who have both silicone and scanned ear impressions completed</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="4.6" lower_limit="2" upper_limit="5"/>
+                    <measurement group_id="O2" value="3.9" lower_limit="1" upper_limit="5"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Subjective Feedback, Pleasantness of Experience</title>
+        <description>Each participant answered the question &quot;How pleasant do you rate the impression/scanning procedure?&quot; after each procedure. Participants rated the the pleasantness on a scale from 1 (very pleasant) to 5 (very unpleasant).</description>
+        <time_frame>Day one</time_frame>
+        <population>All participants who had both silicone and scanned ear impressions completed</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All participants who have bilateral impressions taken via a commercially available 3D ear scanner. This is done according to standard of care.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All participants who have bilateral impressions taken using a two part silicone impression material which fills the ear and produces a physical cast of the ear canal. This is performed according to standard of care.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Subjective Feedback, Pleasantness of Experience</title>
+          <description>Each participant answered the question &quot;How pleasant do you rate the impression/scanning procedure?&quot; after each procedure. Participants rated the the pleasantness on a scale from 1 (very pleasant) to 5 (very unpleasant).</description>
+          <population>All participants who had both silicone and scanned ear impressions completed</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="1.73" lower_limit="1" upper_limit="3"/>
+                    <measurement group_id="O2" value="2.4" lower_limit="1" upper_limit="4"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Subjective Feedback on the Perceived Improvement of Actual Device Fitting Using Each Impression Procedure Compared to a Non-custom Hearing Aid Fitting</title>
+        <description>Each participant answered the question at the end of each procedure- &quot;Compared to a non-custom fitting, do you feel that the method of impression/scanning improves the hearing aid process for you?&quot;, and rated on a scale from 1 (very improved) to 5 (much worse).</description>
+        <time_frame>Day one</time_frame>
+        <population>All participants who had both silicone and scanned ear impressions completed</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All participants who have bilateral impressions completed using a commercially available 3D ear scanner. This is performed according to standard of care.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All participants who have bilateral impressions taken using a two part silicone impression material which fills the ear and produces a physical cast of the ear canal. This is done according to standard of care.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Subjective Feedback on the Perceived Improvement of Actual Device Fitting Using Each Impression Procedure Compared to a Non-custom Hearing Aid Fitting</title>
+          <description>Each participant answered the question at the end of each procedure- &quot;Compared to a non-custom fitting, do you feel that the method of impression/scanning improves the hearing aid process for you?&quot;, and rated on a scale from 1 (very improved) to 5 (much worse).</description>
+          <population>All participants who had both silicone and scanned ear impressions completed</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="1.77" lower_limit="1" upper_limit="3"/>
+                    <measurement group_id="O2" value="2.13" lower_limit="1" upper_limit="4"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Clinician Subjective Rating of Ease of Procedure on a Scale From 1 (Not at All Easy) to 10 (Most Ease)</title>
+        <description>Clinicians answered a question after each procedure on each participant- &quot;How easy was it to perform the procedure? on a scale from 1 (not at all easy) to 10(most ease).</description>
+        <time_frame>Day 1</time_frame>
+        <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All bilateral earmold scans taken using the 3D scanner. Clinicians rate the ease of procedure for each participant.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All bilateral earmold impressions taken using the conventional silicone material. Clinicians rate the ease of procedure for each participant.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Clinician Subjective Rating of Ease of Procedure on a Scale From 1 (Not at All Easy) to 10 (Most Ease)</title>
+          <description>Clinicians answered a question after each procedure on each participant- &quot;How easy was it to perform the procedure? on a scale from 1 (not at all easy) to 10(most ease).</description>
+          <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="8.13" lower_limit="2" upper_limit="10"/>
+                    <measurement group_id="O2" value="9.27" lower_limit="4" upper_limit="10"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Clinician Subjective Rating of Individual Potential for Improvement When Performing Each Procedure 1 (no Potential for Improvement) to 3 (a Lot of Potential for Improvement)</title>
+        <description>Clinicians answered a question after each procedure on each participant they saw- &quot;Do you feel like there was any potential for improvement when performing this procedure?&quot;. Each clinician rated their own potential for improvement on a scale from 1(no potential for improvement, clinician was very satisfied with impression) to 3 (a lot of potential for improvement, clinician felt impression was inferior).</description>
+        <time_frame>Day 1</time_frame>
+        <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All participants who have bilateral earmold impressions taken using the 3D scanner. The potential for improvement of the scan for each patient is rated by the clinician.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All participants who have bilateral earmold impressions taken using conventional silicone impression material. The potential for improvement of the impressions for each patient is rated by the clinician.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Clinician Subjective Rating of Individual Potential for Improvement When Performing Each Procedure 1 (no Potential for Improvement) to 3 (a Lot of Potential for Improvement)</title>
+          <description>Clinicians answered a question after each procedure on each participant they saw- &quot;Do you feel like there was any potential for improvement when performing this procedure?&quot;. Each clinician rated their own potential for improvement on a scale from 1(no potential for improvement, clinician was very satisfied with impression) to 3 (a lot of potential for improvement, clinician felt impression was inferior).</description>
+          <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="1.6" lower_limit="1" upper_limit="3"/>
+                    <measurement group_id="O2" value="1.2" lower_limit="1" upper_limit="2"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Clinician Subjective Rating of Individual Confidence That Method of Impression Will Yield a Quality Custom Product for the Participant on a Scale From 1 (Not at All Confident) to 3 (Very Confident).</title>
+        <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How confident are you that the method of impression/scanning will yield a quality custom product?&quot; on a scale from 1 (not at all confident) to 3 (very confident).</description>
+        <time_frame>Day 1</time_frame>
+        <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All bilateral scans performed using the 3D scanner. Each clinician rated their confidence level that the finished 3D ear scans would result in a quality custom ear piece for the individual participant.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All bilateral scans performed using conventional silicone impression material. Each clinician rated their confidence level that the finished impressions would result in a quality custom ear piece for the individual participant.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Clinician Subjective Rating of Individual Confidence That Method of Impression Will Yield a Quality Custom Product for the Participant on a Scale From 1 (Not at All Confident) to 3 (Very Confident).</title>
+          <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How confident are you that the method of impression/scanning will yield a quality custom product?&quot; on a scale from 1 (not at all confident) to 3 (very confident).</description>
+          <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="2.6" lower_limit="1" upper_limit="3"/>
+                    <measurement group_id="O2" value="2.9" lower_limit="2" upper_limit="3"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Clinician Subjective Rating of Overall Experience of Each Procedure.</title>
+        <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How would you rate the overall experience of performing this procedure?&quot; using a scale from 1 (worst) to 5 (best).</description>
+        <time_frame>Day 1</time_frame>
+        <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>3D Scanning Technology</title>
+            <description>All earmold scans taken using the 3D scanner. Each clinician rated their own overall experience with each set of scans.</description>
+          </group>
+          <group group_id="O2">
+            <title>Conventional Silicone Impression Procedure</title>
+            <description>All earmold impressions taken using conventional silicone material. Each clinician rated their own overall experience with each set of silicone impressions.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Clinician Subjective Rating of Overall Experience of Each Procedure.</title>
+          <description>Clinicians answered a question after each procedure on each participant they saw- &quot;How would you rate the overall experience of performing this procedure?&quot; using a scale from 1 (worst) to 5 (best).</description>
+          <population>All bilateral ear impressions taken using both the 3D ear scanning technology and the silicone impression procedure.</population>
+          <units>score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="30"/>
+                <count group_id="O2" value="30"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="4.2" lower_limit="2" upper_limit="5"/>
+                    <measurement group_id="O2" value="4.5" lower_limit="3" upper_limit="5"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+    </outcome_list>
+
+    <reported_events>
+      <time_frame>up to 30 days after participant was seen for impressions.</time_frame>
+      <desc>Any adverse events that occur at time of appointment are documented on adverse event template form (TPL-518) and follow up continues with participant for 30 days or until event is resolved, or a referral has been made to appropriate medical professional.</desc>
+      <group_list>
+        <group group_id="E1">
+          <title>All Participants</title>
+          <description>All participants will have bilateral impressions taken with both methodologies.&#xD;
+A commercially-available ear scanning device used according to standard of care. A hand-held device is used and is considered less invasive than conventional earmold impressions.&#xD;
+Conventional silicon ear impressions: A two part silicon impression material that is used to fill the ear and produce a physical cast of the ear canal. The procedure is standard of care.</description>
+        </group>
+      </group_list>
+      <serious_events>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, all-cause mortality</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="30"/>
+              </event>
+              <event>
+                <sub_title>Total, serious adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="30"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </serious_events>
+      <other_events>
+        <frequency_threshold>0</frequency_threshold>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, other adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="30"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </other_events>
+    </reported_events>
+
+    <certain_agreements>
+      <pi_employee>All Principal Investigators ARE employed by the organization sponsoring the study.</pi_employee>
+      <restrictive_agreement>There is NOT an agreement between Principal Investigators and the Sponsor (or its agents) that restricts the PI's rights to discuss or publish trial results after the trial is completed. </restrictive_agreement>
+    </certain_agreements>
+    <point_of_contact>
+      <name_or_title>Principal Investigator, Director of Research</name_or_title>
+      <organization>Sonova USCS</organization>
+      <phone>630-821-5000</phone>
+      <email>phonakaudiologyresearch@gmail.com</email>
+    </point_of_contact>
+  </clinical_results>
+</clinical_study>
+

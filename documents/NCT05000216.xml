@@ -1,0 +1,1579 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05000216</url>
+  </required_header>
+  <id_info>
+    <org_study_id>DAIT ACV01</org_study_id>
+    <secondary_id>NIAID CRMS ID#: 38873</secondary_id>
+    <nct_id>NCT05000216</nct_id>
+  </id_info>
+  <brief_title>COVID-19 Booster Vaccine in Autoimmune Disease Non-Responders</brief_title>
+  <official_title>Booster Effects With Autoimmune Treatments in Patients With Poor Response to Initial COVID-19 Vaccine (ACV01)</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>National Institute of Allergy and Infectious Diseases (NIAID)</agency>
+      <agency_class>NIH</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Autoimmunity Centers of Excellence</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Rho Federal Systems Division, Inc.</agency>
+      <agency_class>Industry</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>National Institute of Allergy and Infectious Diseases (NIAID)</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This is a randomized, multi-site, adaptive, open-label clinical trial comparing the immune&#xD;
+      response to different additional doses of COVID-19 vaccine in participants with autoimmune&#xD;
+      disease requiring IS medications. All study participants will have negative serologic or&#xD;
+      suboptimal responses (defined as a Roche Elecsys® Anti-SARS-CoV-2 S result ≤200 U/mL) or a&#xD;
+      low immune response (defined as a Roche Elecsys® Anti-SARS-CoV-2 S result &gt;200 U/ml and ≤2500&#xD;
+      U/mL) to their previous doses of COVID-19 vaccine.&#xD;
+&#xD;
+      The study will focus on 5 autoimmune diseases in adults:&#xD;
+&#xD;
+        -  Systemic Lupus Erythematosus (SLE)&#xD;
+&#xD;
+        -  Rheumatoid Arthritis (RA)&#xD;
+&#xD;
+        -  Multiple Sclerosis (MS)&#xD;
+&#xD;
+        -  Systemic Sclerosis (SSc), and&#xD;
+&#xD;
+        -  Pemphigus.&#xD;
+&#xD;
+      This study will focus on 4 autoimmune diseases in pediatric participants:&#xD;
+&#xD;
+        -  Systemic Lupus Erythematosus (SLE)&#xD;
+&#xD;
+        -  Juvenile Idiopathic Arthritis (JIA)&#xD;
+&#xD;
+        -  Pediatric-Onset Multiple Sclerosis (POMS)&#xD;
+&#xD;
+        -  Juvenile Dermatomyositis (JDM)&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Adult Population:&#xD;
+&#xD;
+      Stage 1 of this trial will enroll up to a maximum of 900 adult study participants (up to 60&#xD;
+      participants per arm).&#xD;
+&#xD;
+      Participants will be assigned to one of 3 cohorts based on their IS regimens:&#xD;
+&#xD;
+        -  Cohort A: Receipt of MMF or MPA&#xD;
+&#xD;
+        -  Cohort B: Receipt of MTX&#xD;
+&#xD;
+        -  Cohort C: Receipt of any BCDT within the past 18 months.&#xD;
+&#xD;
+      Treatment Arms: Participants in Cohorts A, B, and C will be assigned to receive an additional&#xD;
+      dose of the same COVID-19 vaccine as their original vaccine series. The trial initially&#xD;
+      enrolled participants who were vaccinated with the Pfizer-BioNTech COVID-19 Vaccine, the&#xD;
+      Moderna COVID-19 Vaccine, and the Janssen COVID-19 Vaccine. Update: Arms to receive an&#xD;
+      additional homologous vaccine dose after an initial Janssen COVID 19 Vaccine were closed to&#xD;
+      enrollment after the CDC updated its recommendations to express a clinical preference for&#xD;
+      individuals to receive an mRNA COVID-19 vaccine over the Janssen COVID-19 vaccine. All Adult&#xD;
+      Stage 1 treatment arms were closed to enrollment on 15 August 2022.&#xD;
+&#xD;
+      Participants in Cohorts A and B will be randomized into 2 IS medication treatment plans as&#xD;
+      follows:&#xD;
+&#xD;
+        -  Participants continue to take their cohort-defining IS medications without alterations&#xD;
+           in schedule and dosing.&#xD;
+&#xD;
+        -  Participants withhold their cohort-defining IS medications before and after the&#xD;
+           additional homologous vaccine dose per protocol instructions.&#xD;
+&#xD;
+      A participant will be enrolled in the study for a maximum of approximately 13 months.&#xD;
+&#xD;
+      Stage 2 of this trial will include up to a maximum of 960 adult study participants (up to&#xD;
+      80per arm) with a Roche Elecsys® Anti-SARS-CoV-2 S result ≤2500 U/mL after previous COVID-19&#xD;
+      vaccine administration (at least 3 doses of mRNA vaccine(s) or 2 doses of the Janssen&#xD;
+      COVID-19 Vaccine). Participants will be eligible to receive a dose of an alternative COVID-19&#xD;
+      vaccine.&#xD;
+&#xD;
+      Participants may have received their previous COVID-19 vaccine prior to enrollment in the&#xD;
+      study (&quot;newly recruited participant&quot;), or they may have received their previous COVID-19&#xD;
+      vaccine as a study participant and then (re-) enter into Stage 2 (&quot;rollover participant&quot;).&#xD;
+      Participants can also roll over into Stage 2 via two pathways:&#xD;
+&#xD;
+        -  Stage 1 participant rolls over to Stage 2&#xD;
+&#xD;
+        -  Stage 2 participant rolls over to a different Stage 2 treatment arm&#xD;
+&#xD;
+      Participants will be allocated to 1 of 3 cohorts based on their IS regimens:&#xD;
+&#xD;
+        -  Cohort D: Receipt of MMF or MPA&#xD;
+&#xD;
+        -  Cohort E: Receipt of MTX&#xD;
+&#xD;
+        -  Cohort F: Receipt of any BCDT within the past 18 months.&#xD;
+&#xD;
+      Treatment Arms: Participants in Cohorts D, E, and F will receive a dose of an alternative&#xD;
+      COVID-19 vaccine compared to their previous COVID-19 vaccine doses. Originally, participants&#xD;
+      who previously received 3 total doses of a single mRNA vaccine (Moderna COVID-19 Vaccine OR&#xD;
+      Pfizer- BioNTech COVID-19 Vaccine) received their choice of either the Janssen vector-based&#xD;
+      COVID-19 vaccine or the other mRNA COVID-19 vaccine, and participants who previously received&#xD;
+      2 doses of the Janssen vector based COVID-19 vaccine received the Moderna COVID-19 Vaccine.&#xD;
+&#xD;
+      Update: Beginning with v4.0 of the protocol, this trial will not utilize the Janssen&#xD;
+      vector-based COVID-19 vaccine. Participants who previously received 3 total doses of a single&#xD;
+      mRNA vaccine will receive their choice of an alternative mRNA COVID-19 vaccine or the&#xD;
+      Sanofi-GSK protein based COVID-19 vaccine. Participants who previously received 4 or more&#xD;
+      doses of a single mRNA vaccine or 3 or more doses of a mixture mRNA vaccines (Moderna&#xD;
+      COVID-19 Vaccine AND Pfizer-BioNTech COVID-19 Vaccine, in any order or combination) will&#xD;
+      receive the Sanofi-GSK protein-based COVID-19 vaccine.&#xD;
+&#xD;
+      Participants in Cohorts D and E will withhold their cohort-defining IS medications before and&#xD;
+      after the alternative vaccine dose per protocol instructions. Participants in Cohort F who&#xD;
+      are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications before and&#xD;
+      after the alternative vaccine dose per protocol instructions.&#xD;
+&#xD;
+      Visits to assess endpoints will occur at Baseline (Week 0), Week 4 ± 1 week, Week 12 ± 2&#xD;
+      weeks, Week 24 ± 2 weeks, Week 36 ± 2 weeks, and Week 48 ± 2 weeks. A participant who is&#xD;
+      newly recruited to the study for entry into Stage 2 may be on study for up to a maximum of 13&#xD;
+      months. A participant who enters Stage 2 after a serologic negative, suboptimal, or low&#xD;
+      immune response to their Stage 1 vaccine dose may be on study for up to a maximum of 26&#xD;
+      months. Rollover participants will discontinue follow-up as part of Stage 1 upon rollover&#xD;
+      into Stage 2. A participant who rolls over to a different Stage 2 treatment arm 2 after a&#xD;
+      serologic negative, suboptimal, or low immune response to another Stage 2 vaccine dose may be&#xD;
+      on study for up to a maximum of 38 months.&#xD;
+&#xD;
+      Pediatric Population:&#xD;
+&#xD;
+      Stage 1 in the pediatric portion of this trial will enroll up to a maximum of 800&#xD;
+      participants (2-17 years of age) with a Roche Elecsys® Anti-SARS-CoV-2 S result ≤2500 U/mL&#xD;
+      after receiving an initial COVID-19 vaccine regimen (up to 80participants per arm). Vaccines&#xD;
+      will be included in this protocol as they receive EUA or approval by FDA for a given age&#xD;
+      group. Pediatric participants will have 1 of 4 autoimmune diseases: pediatric SLE, juvenile&#xD;
+      idiopathic arthritis (JIA), juvenile dermatomyositis (JDM), or pediatriconset multiple&#xD;
+      sclerosis (POMS). Participants will be assigned to 1 of 3 cohorts based on their IS regimens:&#xD;
+&#xD;
+        -  Cohort A: Receipt of MMF or MPA&#xD;
+&#xD;
+        -  Cohort B: Receipt of MTX&#xD;
+&#xD;
+        -  Cohort C: Receipt of any BCDT within the past 18 months.&#xD;
+&#xD;
+      Treatment Arms: Participants in Cohorts A, B, and C will be assigned to receive an additional&#xD;
+      dose of the same vaccine as their original vaccine series. Based on FDA EUA status, pediatric&#xD;
+      participants were initially eligible to receive the Pfizer-BioNTech COVID-19 Vaccine only.&#xD;
+&#xD;
+      Participants in Cohorts A and B will be randomized into 2 IS medication treatment plans as&#xD;
+      follows):&#xD;
+&#xD;
+        -  Participants continue to take their cohort-defining IS medications without alterations&#xD;
+           in schedule and dosing.&#xD;
+&#xD;
+        -  Participants withhold their cohort-defining IS medications before and after the&#xD;
+           additional homologous vaccine dose per protocol instructions.&#xD;
+&#xD;
+      A participant will be enrolled in the study for a maximum of approximately 13 months.&#xD;
+&#xD;
+      Stage 2 of the pediatric portion of this trial will include up to a maximum of 480 pediatric&#xD;
+      study participants (up to 80 per arm) with a Roche Elecsys® Anti-SARS-CoV-2 S result ≤2500&#xD;
+      U/mL after previous COVID-19 vaccine administration (an age-appropriate EUA-authorized or&#xD;
+      FDA-approved initial COVID-19 vaccine regimen plus 1 additional dose of the same vaccine).&#xD;
+      All participants (2-17 years of age) who previously received doses of the Pfizer-BioNTech&#xD;
+      COVID-19 Vaccine are eligible to receive an age-appropriate dose of the Moderna COVID-19&#xD;
+      Vaccine. Participants 12 through 17 years of age who previously received doses of the Moderna&#xD;
+      COVID-19 vaccine are eligible to receive an age-appropriate dose of the Pfizer-BioNTech&#xD;
+      COVID-19 Vaccine. Participants will be eligible to receive a dose of an alternative COVID-19&#xD;
+      vaccine. Participants may have received their previous COVID-19 vaccine as a study&#xD;
+      participant and then enter into Stage 2 (&quot;rollover participant&quot;), or they may have received&#xD;
+      their previous COVID-19 vaccine prior to enrollment in the study (&quot;newly recruited&#xD;
+      participant&quot;).&#xD;
+&#xD;
+      Participants will be allocated to 1 of 3 cohorts based on their IS regimens:&#xD;
+&#xD;
+        -  Cohort D: Receipt of MMF or MPA (± other rheumatic disease medications, including&#xD;
+           biologics)&#xD;
+&#xD;
+           o Participants who are taking MMF or MPA (without additional B cell depleting&#xD;
+           medications or MTX) will be placed in this cohort.&#xD;
+&#xD;
+        -  Cohort E: Receipt of MTX (± other rheumatic disease medications, including biologics)&#xD;
+&#xD;
+           o Participants who are taking MTX (without additional B cell depleting medications or&#xD;
+           MMF/ MPA) will be placed in this cohort.&#xD;
+&#xD;
+        -  Cohort F: Receipt of B cell depletion therapy within the past 18 months (± other&#xD;
+           rheumatic disease medications) o Participants taking B cell depletion medications,&#xD;
+           regardless of whether they are also taking MMF or MTX, will be placed in this cohort.&#xD;
+&#xD;
+      Treatment Arms: Participants in Cohorts D, E, and F will receive a dose of an alternative&#xD;
+      COVID-19 vaccine compared to their previous COVID-19 vaccine doses. Participants who&#xD;
+      previously received age-appropriate doses of a single mRNA vaccine (Moderna COVID-19 Vaccine&#xD;
+      OR Pfizer-BioNTech COVID-19 Vaccine, as noted above) will receive the other mRNA COVID-19&#xD;
+      vaccine.&#xD;
+&#xD;
+      Beginning with v7.0 of the protocol all vaccines used are bivalent versions replacing&#xD;
+      original monovalent versions.&#xD;
+&#xD;
+      Participants in Cohorts D and E will withhold their cohort-defining IS medications before and&#xD;
+      after the alternative vaccine dose per protocol instructions (see Section 7.1.1&#xD;
+      Protocol-mandated Medications).&#xD;
+&#xD;
+      Participants in Cohort F who are taking MMF, MPA, or MTX in addition to B cell depletion&#xD;
+      therapies (BCDTs) will withhold these medications before and after the alternative vaccine&#xD;
+      dose per protocol instruction.&#xD;
+&#xD;
+      A participant who enters Stage 2 after a serologic negative, suboptimal, or low immune&#xD;
+      response to their Stage 1 vaccine dose may be on study for up to a maximum of 26 months.&#xD;
+      Rollover participants will discontinue follow-up as part of Stage 1 upon rollover into Stage&#xD;
+      2. A participant who is newly recruited to the study for entry into Stage 2 may be on study&#xD;
+      for up to a maximum of 13 months.&#xD;
+&#xD;
+      Adaptive Design&#xD;
+&#xD;
+      An adaptive design will be employed such that cohorts and arms defined by additional vaccine&#xD;
+      doses and IS treatment plans may be added or modified based on emerging data from existing&#xD;
+      and new FDA Emergency Use Authorization (EUA) or approvals of COVID-19 vaccines:&#xD;
+&#xD;
+        -  New cohorts may be defined based on changes in the medication groups if it becomes&#xD;
+           obvious that certain medications are highly associated with suboptimal or low immune&#xD;
+           serologic response to initial COVID-19 vaccine regimen.&#xD;
+&#xD;
+        -  Cohorts may limit or expand the autoimmune diseases that are eligible to be included in&#xD;
+           the clinical trial and may include expansion cohorts of underrepresented diseases.&#xD;
+&#xD;
+        -  New cohorts may include participants whose antibody response falls to suboptimal or low&#xD;
+           immune levels over time.&#xD;
+&#xD;
+        -  Based upon timing of the FDA EUA authorization for children of each of the COVID-19&#xD;
+           vaccines used in this trial, the age range of the inclusion criteria may be expanded.&#xD;
+&#xD;
+        -  Allocation or randomization to treatment with new COVID-19 vaccines may be incorporated&#xD;
+           into the design when the products become available.&#xD;
+&#xD;
+        -  Identification of additional strategies to enhance vaccine responsiveness in autoimmune&#xD;
+           diseases, including a temporary switch of immunomodulatory medications.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Active, not recruiting</overall_status>
+  <start_date type="Actual">August 13, 2021</start_date>
+  <completion_date type="Anticipated">November 2024</completion_date>
+  <primary_completion_date type="Anticipated">December 2023</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <intervention_model_description>Adults and Pediatrics&#xD;
+Stage 1: Participants in Cohorts A and B will be randomized into two immunosuppressive (IS) medication treatment plans as follows:&#xD;
+Participants continue to take their cohort-defining IS medications without alterations in schedule and dosing&#xD;
+Participants withhold their cohort-defining IS medications before and after additional homologous vaccine dose, per protocol instruction&#xD;
+Cohort C: No randomization-Participants continue to take their IS medications without alterations in schedule and dosing.&#xD;
+Stage 2: Participants in Cohorts D and E will withhold their cohort-defining IS medications before and after additional alternative vaccine dose, per protocol instruction. Cohort F: No randomization-Participants withhold their IS medications before and after additional alternative vaccine dose, per protocol instruction</intervention_model_description>
+    <primary_purpose>Prevention</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Proportion of adult and pediatric participants who have a protective antibody response at Week 4</measure>
+    <time_frame>Week 4 Status Post Receipt of COVID-19 Vaccination</time_frame>
+    <description>Efficacy measure.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Percentage of Subset Participants Who Seroconverted</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine booster) and Weeks 4, 12, 24, 36, and 48</time_frame>
+    <description>Efficacy measure, evaluated in subset of participants who are anti-COVID-19 antibody negative at Baseline.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Fold increase in anti-COVID-19 antibody levels at Week 4, following participant receipt of a booster dose of COVID-19 vaccine</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine booster), Week 4 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>Efficacy measure, evaluated in subset of participants who are anti-COVID-19 antibody positive at Week 0 (Baseline).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in anti-COVID-19 antibody response</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine booster) and Weeks 4, 12, 24, 36, and 48</time_frame>
+    <description>Efficacy measure.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in anti-SARS-CoV-2 neutralizing antibody levels</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine booster) and Weeks 4, 12, 24, 36, and 48</time_frame>
+    <description>Efficacy measure, employing neutralization and pseudo-neutralization assays.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity after receipt of additional doses of COVID-19 vaccine as measured by the Clinical Global Impression of Change (CGI-C)</measure>
+    <time_frame>Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Dose</time_frame>
+    <description>A measure of disease activity and efficacy.&#xD;
+CGI-C: Clinician's global impression of a participant's clinical condition in terms of change relative to the start of treatment. Rated on a 7-point scale from 1 (very much improved) to 7 (very much worse). Higher score = more affected.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity after receipt of additional doses of COVID-19 vaccine as measured by the Physician's Global Assessment</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Systemic Lupus Erythematosus (SLE) as measured by Hybrid Systemic Lupus Erythematosus Disease Activity Index (hSLEDAI)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of SLE disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Systemic Lupus Erythematosus (SLE) as measured by Thanou modified SELENA-SLEDAI Flare Index for Systemic Lupus Erythematosus (SLE)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48</time_frame>
+    <description>A measure of SLE disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Rheumatoid Arthritis (RA) as measured by Disease Activity Score 28 C-reactive Protein (DAS28-CRP)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of RA disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Systemic Sclerosis (SSc) as measured by Disease Flare Activity</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of SSc disease activity and efficacy.&#xD;
+SSc disease flare assessments (including participant self- reported flare assessment). A flare is indicative of increased SSc-related disease activity.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Pemphigus as measured by Disease Area Index (PDAI) for Pemphigus</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of pemphigus disease activity and efficacy.&#xD;
+The PDAI is specific cutaneous and mucosal disease activity assessment performed by the physician and is based on evaluation of lesions in well-defined anatomical locations.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participant subset with Multiple Sclerosis (MS) as measured by Physician assessed relapse for MS</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of MS disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with juvenile idiopathic arthritis (JIA) as measured by JADAS10</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of JIA disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with JIA as measured by Psoriasis Area and Severity Index (PASI) for psoriatic arthritis</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of JIA disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with pediatric-onset multiple sclerosis (POMS) as measured by SLEDAI-2K</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of MS disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with POMS as measured by childhood-onset SLE Criteria for Global Flare</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of POMS disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with juvenile dermatomyositis (JDM) as measured by Childhood Mysositis Assessment Scale</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of JDM disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with JDM as measured by JDM Disease Activity Score (DAS)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of JDM disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participant subset with Multiple Sclerosis (MS) as measured by Physician assessed relapse for MS (POMS)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of MS disease activity and efficacy.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in adult participants as measured by the Patient-Reported Outcomes Measurement Information System (PROMIS-29)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of disease activity and efficacy. The Patient-Reported Outcomes Measurement Information System (PROMIS-29) self-report assesses functioning and well-being in physical, mental and social domains of health. The PROMIS-29 consists of seven health domains with four 5-level items associated with each and a pain intensity assessment using a 0-10 numeric rank. The seven health domains include physical function, fatigue, pain interference, depressive symptoms, anxiety, ability to participate in social roles and activities, and sleep disturbance.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity in pediatric participants as measured by the Pediatric Quality of Life Inventory (PedsQL)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of disease activity and efficacy. The Patient-Reported Outcomes Measurement Information System (PROMIS-29) self-report assesses functioning and well-being in physical, mental and social domains of health. The PROMIS-29 consists of seven health domains with four 5-level items associated with each and a pain intensity assessment using a 0-10 numeric rank. The seven health domains include physical function, fatigue, pain interference, depressive symptoms, anxiety, ability to participate in social roles and activities, and sleep disturbance.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity as measured by the Patient Global Assessment</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of disease activity and efficacy. The patient global assessment of disease activity is measured using a 100mm Visual Analog Scale (VAS) ranging from 0=very good to 100=very bad. Change=&lt;week status post receipt of booster vaccine&gt; score minus baseline score. A negative score indicates an improvement in disease activity and a positive score indicates worsening.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in disease activity as measured by the Patient Global Impression of Change (PGI-C)</measure>
+    <time_frame>Baseline (prior to receipt of COVID-19 vaccine doses) and Weeks 4, 12, 24, 36, and 48 Status Post Receipt of COVID-19 Vaccine Booster Dose</time_frame>
+    <description>A measure of disease activity and efficacy. Participant's Global Impression of Change Reported on PGI-C Scale (1-7 Point Scale Ranging From 1 &quot;Very Much Improved&quot; to 7 &quot;Very Much Worse&quot;).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any solicited Grade 1 or higher adverse events related to additional doses of the COVID-19 vaccine</measure>
+    <time_frame>Through Day 7 post study vaccination</time_frame>
+    <description>Safety measure status post receipt of study vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any unsolicited Grade 1 or higher adverse events related to additional doses of the COVID-19 vaccine</measure>
+    <time_frame>Through Day 28 post study vaccination</time_frame>
+    <description>Safety measure status post receipt of study vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any serious adverse events (SAEs)</measure>
+    <time_frame>Up to Week 48 post study vaccination</time_frame>
+    <description>Safety measure status post receipt of study vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any medically attended adverse events (MAAEs)</measure>
+    <time_frame>Up to Week 48 post study vaccination</time_frame>
+    <description>Safety measure status post receipt of study vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any New Onset Chronic Medical Conditions (NOCMCs)</measure>
+    <time_frame>Up to Week 48 post study vaccination</time_frame>
+    <description>Safety measure status post receipt of study vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of participants who experience any Severe Acute Respiratory Syndrome Coronavirus-2 (SARS-CoV-2) infection</measure>
+    <time_frame>Up to Week 48 post study vaccination</time_frame>
+    <description>Efficacy measure.</description>
+  </secondary_outcome>
+  <number_of_arms>43</number_of_arms>
+  <enrollment type="Anticipated">2340</enrollment>
+  <condition>Rheumatoid Arthritis (RA)</condition>
+  <condition>Systemic Lupus Erythematosus (SLE)</condition>
+  <condition>Pemphigus Vulgaris</condition>
+  <condition>Multiple Sclerosis (MS)</condition>
+  <condition>Systemic Sclerosis (SSc)</condition>
+  <condition>Pediatric SLE</condition>
+  <condition>Juvenile Idiopathic Arthritis (JIA)</condition>
+  <condition>Juvenile Dermatomyositis (JDM)</condition>
+  <condition>Pediatric-Onset Multiple Sclerosis (POMS)</condition>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A1: Moderna mRNA-1273 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will receive an additional dose of the Moderna COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A2: BNT162b2 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A3: Ad26.COV2.S + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 3.0. Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will receive the Janssen COVID-19 vaccine booster (1 dose) and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A4: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A5: BNT162b2 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Pfizer-BioNTech COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A6: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 3.0. Adult participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after the Janssen COVID-19 vaccine booster (1 dose), per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B1: Moderna mRNA-1273 + Continue IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will receive an additional dose of the Moderna COVID-19 vaccine booster and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B2: BNT162b2 + Continue IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine booster and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B3: Ad26.COV2.S + Continue IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 3.0. Adult participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will receive the Janssen COVID-19 vaccine booster (1 dose) and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B4: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult Participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B5: BNT162b2 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Pfizer-BioNTech COVID-19 vaccine booster, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B6: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 3.0. Adult participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after the Janssen COVID-19 vaccine booster (1 dose), per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort C, Arm C1: Moderna mRNA-1273 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will receive an additional dose of the Moderna COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort C, Arm C2: BNT162b2 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort C, Arm C3: Ad26.COV2.S + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 3.0. Adult participants taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will receive the Janssen COVID-19 vaccine booster (1 dose) and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D1: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 4.0. Adult participants who previously received an mRNA vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Janssen COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D2: Alternative mRNA Vaccine + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of an alternative COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D3: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received the Janssen COVID-19 vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E1: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 4.0. Adult participants who previously received an mRNA vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Janssen COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E2: Alternative mRNA Vaccine + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of an alternative COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E3: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received the Janssen COVID-19 vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F1: Ad26.COV2.S + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm closed, effective protocol version 4.0. Adult participants who previously received an mRNA vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX ) before and after receiving a dose of the Janssen COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F2: Alternative mRNA Vaccine + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX) before and after receiving a dose of the alternative COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F3: Moderna mRNA-1273 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received the Janssen COVID-19 vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction. Beginning with version 6.0 of the protocol, bivalent versions of the mRNA vaccines, Moderna and Pfizer-BioNTech COVID-19 vaccines, replaced original monovalent versions.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Sanofi-GSK COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Sanofi-GSK COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Adult participants who previously received an mRNA vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX) before and after receiving a dose of the Sanofi-GSK COVID-19 vaccine, per protocol instruction</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A1P: Moderna mRNA-1273, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will receive an additional dose of the Moderna COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A2P: BNT162b2, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A4P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort A, Arm A5P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Pfizer-BioNTech COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B1P: Moderna mRNA-1273, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will receive an additional dose of the Moderna COVID-19 vaccine booster and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B2P: BNT162b2, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine booster and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B4P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort B, Arm B5P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease will withhold their immunosuppressive medications (IS) before and after receiving an additional dose of the Pfizer-BioNTech COVID-19 vaccine booster, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort C, Arm C1P: Moderna mRNA-1273, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will receive an additional dose of the Moderna COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort C, Arm C2P: BNT162b2, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will receive an additional dose of the Pfizer-BioNTech COVID-19 vaccine and continue to take their immunosuppressive medications (IS) without alterations in schedule and dosing.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D1P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Moderna COVID-19 vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Pfizer-BioNTech COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort D, Arm D2P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Pfizer-BioNTech COVID-19 vaccine and who are taking MMF or MPA (without additional B cell depleting medications or MTX) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E1P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Moderna COVID-19 vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Pfizer-BioNTech COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort E, Arm E2P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Pfizer-BioNTech COVID-19 vaccine and who are taking methotrexate (without additional B cell depleting medications or MMF/ MPA) for management of their underlying autoimmune disease, will withhold their immunosuppressive medications (IS) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F1P: BNT162b2, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Moderna COVID-19 vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX) before and after receiving a dose of the Pfizer-BioNTech COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort F, Arm F2P: Moderna mRNA-1273, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Pediatric participants who previously received the Pfizer-BioNTech COVID-19 vaccine and who are taking B cell depletion medication(s) for management of their underlying autoimmune disease, regardless of whether they are also taking MMF or MTX, will continue to take their prescribed BCDTs without alterations in schedule and dosing. Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX) before and after receiving a dose of the Moderna COVID-19 vaccine, per protocol instruction.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Moderna mRNA-1273</intervention_name>
+    <description>Administration: One dose administered intramuscularly.</description>
+    <arm_group_label>Cohort A, Arm A1: Moderna mRNA-1273 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A4: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B1: Moderna mRNA-1273 + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B4: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C1: Moderna mRNA-1273 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <other_name>mRNA-1273 vaccine (Moderna)</other_name>
+    <other_name>Moderna COVID-19 Vaccine</other_name>
+    <other_name>SARS-CoV-2 RNA vaccine</other_name>
+    <other_name>COVID-19 vaccine</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>BNT162b2</intervention_name>
+    <description>Administration: One dose administered intramuscularly.</description>
+    <arm_group_label>Cohort A, Arm A2: BNT162b2 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A5: BNT162b2 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B2: BNT162b2 + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B5: BNT162b2 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C2: BNT162b2 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2: Alternative mRNA Vaccine + Withhold IS (MMF or MPA)</arm_group_label>
+    <other_name>mRNA-1273 vaccine (Pfizer/BioNTech)</other_name>
+    <other_name>SARS-CoV-2 RNA vaccine</other_name>
+    <other_name>Pfizer-BioNTech COVID-19 vaccine</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Ad26.COV2.S</intervention_name>
+    <description>Administration: One dose administered intramuscularly.</description>
+    <arm_group_label>Cohort A, Arm A3: Ad26.COV2.S + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A6: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B3: Ad26.COV2.S + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B6: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C3: Ad26.COV2.S + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D1: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E1: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F1: Ad26.COV2.S + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <other_name>Janssen COVID-19 Vaccine</other_name>
+    <other_name>JNJ-78436735</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Continue IS (MMF or MPA)</intervention_name>
+    <description>Participants continue to take their immunosuppressive (IS) medications for management of their autoimmune disease without alterations in schedule and dosing.</description>
+    <arm_group_label>Cohort A, Arm A1: Moderna mRNA-1273 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A1P: Moderna mRNA-1273, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A2: BNT162b2 + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A2P: BNT162b2, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A3: Ad26.COV2.S + Continue IS (MMF or MPA)</arm_group_label>
+    <other_name>immunosuppressive medication</other_name>
+    <other_name>mycophenolate mofetil</other_name>
+    <other_name>MMF</other_name>
+    <other_name>CellCept®</other_name>
+    <other_name>mycophenolic acid</other_name>
+    <other_name>MPA</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Continue IS (MTX)</intervention_name>
+    <description>Participants continue to take their immunosuppressive (IS) medications for management of their autoimmune disease without alterations in schedule and dosing.</description>
+    <arm_group_label>Cohort B, Arm B1: Moderna mRNA-1273 + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B1P: Moderna mRNA-1273, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B2: BNT162b2 + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B2P: BNT162b2, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B3: Ad26.COV2.S + Continue IS (MTX)</arm_group_label>
+    <other_name>methotrexate</other_name>
+    <other_name>MTX</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Continue IS (B cell depletion therapy)</intervention_name>
+    <description>Participants will continue to take their prescribed immunosuppressive (IS) medications without alterations in schedule and dosing.</description>
+    <arm_group_label>Cohort C, Arm C1: Moderna mRNA-1273 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C1P: Moderna mRNA-1273, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C2: BNT162b2 + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C2P: BNT162b2, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C3: Ad26.COV2.S + Continue IS (B cell depletion therapy)</arm_group_label>
+    <other_name>mAbs targeting CD19 or CD20</other_name>
+    <other_name>anti-BAFF mAb</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Monovalent [B.1.351] CoV2 preS dTM-AS03</intervention_name>
+    <description>One dose administered intramuscularly</description>
+    <arm_group_label>Cohort D, Arm D4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <other_name>Sanofi-GSK COVID-19 Vaccine</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Withhold IS (MMF or MPA)</intervention_name>
+    <description>Participants withhold their cohort-defining immunosuppressive (IS) medications for management of their autoimmune disease before and after the additional vaccine dose per protocol instructions.</description>
+    <arm_group_label>Cohort A, Arm A4: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A4P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A5: BNT162b2 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A5P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A6: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D1: Ad26.COV2.S + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D1P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2: Alternative mRNA Vaccine + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D3: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MMF or MPA)</arm_group_label>
+    <other_name>immunosuppressive medication</other_name>
+    <other_name>mycophenolate mofetil</other_name>
+    <other_name>MMF</other_name>
+    <other_name>CellCept®</other_name>
+    <other_name>mycophenolic acid</other_name>
+    <other_name>MPA</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Withhold IS (MTX)</intervention_name>
+    <description>Participants withhold their cohort-defining immunosuppressive (IS) medications for management of their autoimmune disease before and after the additional vaccine dose per protocol instructions.</description>
+    <arm_group_label>Cohort B, Arm B4: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B4P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B5: BNT162b2 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B5P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B6: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E1: Ad26.COV2.S + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E1P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E2: Alternative mRNA Vaccine + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E2P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E3: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (MTX)</arm_group_label>
+    <other_name>methotrexate</other_name>
+    <other_name>MTX</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Withhold IS (B cell depletion therapy)</intervention_name>
+    <description>Participants who are taking MMF, MPA, or MTX in addition to BCDTs will withhold these medications (MMF, MPA, or MTX ) before and after the additional vaccine dose per protocol instructions. Participants will continue to take their prescribed BCDTs without alterations in schedule and dosing.</description>
+    <arm_group_label>Cohort F, Arm F1: Ad26.COV2.S + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F1P: BNT162b2, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F2: Alternative mRNA Vaccine + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F2P: Moderna mRNA-1273, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F3: Moderna mRNA-1273 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F4: Monovalent [B.1.351] CoV2 preS dTM-AS03 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <other_name>mAbs targeting CD19 or CD20</other_name>
+    <other_name>anti-BAFF mAb</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Moderna mRNA-1273, Bivalent</intervention_name>
+    <description>Administration: One dose administered intramuscularly.</description>
+    <arm_group_label>Cohort A, Arm A1P: Moderna mRNA-1273, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A4P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B1P: Moderna mRNA-1273, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B4P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C1P: Moderna mRNA-1273, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2: Alternative mRNA Vaccine + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2P: Moderna mRNA-1273, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D3: Moderna mRNA-1273 + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E2: Alternative mRNA Vaccine + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E2P: Moderna mRNA-1273, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E3: Moderna mRNA-1273 + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F2: Alternative mRNA Vaccine + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F2P: Moderna mRNA-1273, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F3: Moderna mRNA-1273 + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <other_name>mRNA-1273 vaccine (Moderna), Bivalent</other_name>
+    <other_name>Moderna COVID-19 Vaccine, Bivalent</other_name>
+    <other_name>SARS-CoV-2 RNA vaccine, Bivalent</other_name>
+    <other_name>COVID-19 vaccine, Bivalent</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>BNT162b2, Bivalent</intervention_name>
+    <description>Administration: One dose administered intramuscularly.</description>
+    <arm_group_label>Cohort A, Arm A2P: BNT162b2, Bivalent + Continue IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort A, Arm A5P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B2P: BNT162b2, Bivalent + Continue IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort B, Arm B5P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort C, Arm C2P: BNT162b2, Bivalent + Continue IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D1P: BNT162b2, Bivalent + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort D, Arm D2: Alternative mRNA Vaccine + Withhold IS (MMF or MPA)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E1P: BNT162b2, Bivalent + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort E, Arm E2: Alternative mRNA Vaccine + Withhold IS (MTX)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F1P: BNT162b2, Bivalent + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <arm_group_label>Cohort F, Arm F2: Alternative mRNA Vaccine + Withhold IS (B cell depletion therapy)</arm_group_label>
+    <other_name>mRNA-1273 vaccine (Pfizer/BioNTech), Bivalent</other_name>
+    <other_name>SARS-CoV-2 RNA vaccine, Bivalent</other_name>
+    <other_name>Pfizer-BioNTech COVID-19 vaccine, Bivalent</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        General Adult Inclusion Criteria:&#xD;
+&#xD;
+        1. Willing and able to sign informed consent 2. Documented full COVID-19 vaccination (CDC&#xD;
+        card or documentation in medical records) that was completed at least 4 weeks prior and no&#xD;
+        more than 52 weeks prior to the Stage 1 Screening visit, or if participating in Stage 2, no&#xD;
+        more than 48 weeks prior to the Stage 2 Screening visit.&#xD;
+&#xD;
+        General Exclusion Criteria 2. History of severe allergic reaction to the initial COVID-19&#xD;
+        vaccine regimen, to any component of any of the COVID-19 vaccines, or to polyethylene&#xD;
+        glycol (PEG).&#xD;
+&#xD;
+        3. New diagnosis of malignancy that will require chemotherapy or immunotherapy, or ongoing&#xD;
+        treatment for a malignancy with chemotherapy or immunotherapy.&#xD;
+&#xD;
+        4. Active disease (per the Investigator's decision) resulting in inability to hold the IS&#xD;
+        therapy in the MMF/MPA or MTX arms of the study.&#xD;
+&#xD;
+        a. The potential impact of temporarily holding medication for participants with a recent&#xD;
+        mild disease flare within 4 weeks should be carefully considered.&#xD;
+&#xD;
+        5. Active disease during the Screening period resulting in:&#xD;
+&#xD;
+          1. An increase/addition of any IS medications, or&#xD;
+&#xD;
+          2. A suggestion of MS relapse per the investigator. 6. Recent or current SARS-CoV-2&#xD;
+             infection defined as:&#xD;
+&#xD;
+          1. Documented SARS-CoV-2 infection in the past 30 days (from the day the participant is&#xD;
+             diagnosed by positive test to Screening).&#xD;
+&#xD;
+          2. Positive result on a molecular COVID-19 test at Screening. 8. Inflammatory&#xD;
+             myocarditis/pericarditis within 6 weeks of any COVID-19 vaccine doses.&#xD;
+&#xD;
+             9. Participants with active, ongoing chronic infections. Note: Participants are&#xD;
+             permitted to be on chronic prophylactic antimicrobial therapy. Adults with evidence of&#xD;
+             HIV, Hepatitis B indicated by surface antigen, and Hepatitis C indicated by&#xD;
+             anti-hepatitis C antibody positivity will be excluded. If an adult is negative for&#xD;
+             Hepatitis C viral load at Screening, he/she will be eligible to participate.&#xD;
+&#xD;
+             10. Participants with common variable immunodeficiency disease, as well as any&#xD;
+             participants currently receiving immune globulin replacement therapy. Note: Pediatric&#xD;
+             participants on IVIG therapeutically may enter the study provided they have&#xD;
+             sufficiently quiet disease that they can withhold their IVIG from 8 weeks prior to the&#xD;
+             Screening visit through 4 weeks after vaccination.&#xD;
+&#xD;
+             11. Participants who received licensed or investigational monoclonal antibodies or&#xD;
+             plasma products directed against SARS-CoV-2 within 30 days of Screening.&#xD;
+&#xD;
+             12. Participants who have received any live vaccines within 2 months of the&#xD;
+             anticipated study vaccine dose or who will have need of a live vaccine at any time&#xD;
+             during the study.&#xD;
+&#xD;
+             13. Currently pregnant or breastfeeding (For pediatric participants postmenarchal&#xD;
+             females must have a negative urine pregnancy test at Screening).&#xD;
+&#xD;
+             15. Hemoglobin (Hgb) &lt;8.0 g/dL (80 g/L) 16. Past or current medical problems or&#xD;
+             findings from physical examination or laboratory testing that are not listed above,&#xD;
+             which, in the opinion of the investigator, may pose additional risks from&#xD;
+             participation in the study, may interfere with the participant's ability to comply&#xD;
+             with study requirements or that may impact the quality or interpretation of the data&#xD;
+             obtained from the study.&#xD;
+&#xD;
+             17. Other investigational chemical agent within 30 days or other investigational&#xD;
+             biologic agent within 8 weeks or 5 half-lives (whichever is longer) of Screening.&#xD;
+&#xD;
+             18. Concurrent treatment with cyclophosphamide. Adult participants taking cladribine,&#xD;
+             alemtuzumab, or mitoxantrone will also be excluded.&#xD;
+&#xD;
+             19. Participants currently on any type of dialysis, or who have received a solid organ&#xD;
+             transplant.&#xD;
+&#xD;
+             20. Prisoners or participants who are compulsorily detained (involuntarily&#xD;
+             incarcerated) for treatment of either a psychiatric or physical (e.g., infectious&#xD;
+             disease) illness.&#xD;
+&#xD;
+             21. Taking both MMF/MPA and MTX. 22. Receiving other investigational BCDT as part of a&#xD;
+             clinical trial within 18 months of Screening, unless drug assignment is known and the&#xD;
+             participant received an anti-CD20 or CD19 drug.&#xD;
+&#xD;
+             23. Participants with active systemic infections who have received systemic&#xD;
+             antimicrobials within the 14 days prior to Screening.&#xD;
+&#xD;
+             Adult General Criteria&#xD;
+&#xD;
+             Inclusion Criteria:&#xD;
+&#xD;
+               1. Individuals 18 years of age or older that meet classification criteria for&#xD;
+                  systemic lupus erythematosus (SLE), systemic sclerosis (SSc), rheumatoid&#xD;
+                  arthritis (RA), multiple sclerosis (MS), or pemphigus&#xD;
+&#xD;
+               2. Participants must meet the 2019 ACR/EULAR or 2012 SLICC classification criteria&#xD;
+                  for SLE, the 2010 ACR/EULAR classification criteria for RA, the 2013 EULAR/ACR&#xD;
+                  classification criteria for SSc, the 2017 McDonald criteria for MS, and the&#xD;
+                  international consensus criteria for pemphigus.&#xD;
+&#xD;
+          1. If a participant has been diagnosed with more than one autoimmune disease, the&#xD;
+             participant will be assessed based on the disease that is selected for study entry 6.&#xD;
+             Must be currently taking one of the following IS medications with or without&#xD;
+             additional disease-related medications: MMF (minimum of 1000 mg per day)/MPA (minimum&#xD;
+             of 720 mg per day), MTX (minimum of 7.5mg per week), or B cell depleting agents within&#xD;
+             the past 18 months (such as rituximab, ocrelizumab, ofatumumab).&#xD;
+&#xD;
+          1. If taking MMF/MPA or MTX, the participant must have initiated therapy at least 8 weeks&#xD;
+             prior to randomization and be taking the same medications (regardless of dose) as at&#xD;
+             the time of the initial COVID-19 vaccine regimen. Note: Participants who withheld&#xD;
+             their IS medications around their initial vaccinations are eligible to participate.&#xD;
+&#xD;
+          2. If enrolling in the BCDT cohort, the participant must have received an anti-CD20 or an&#xD;
+             anti-CD19 BCDT in the past 18 months.&#xD;
+&#xD;
+             7. No changes in background IS medications, including MMF/MPA or MTX, in the 4 weeks&#xD;
+             prior to Screening, excluding the following:&#xD;
+&#xD;
+          1. HCQ,&#xD;
+&#xD;
+          2. Intraarticular steroids,&#xD;
+&#xD;
+          3. The addition of prednisone at ≤10mg per day or prednisone at any dose when given for&#xD;
+             ≤3 days, and&#xD;
+&#xD;
+          4. Corticosteroid bursts for non-autoimmune disease-related conditions, such as asthma or&#xD;
+             COPD, are permitted.&#xD;
+&#xD;
+             Adult General Exclusion Criterion 1. Inability or unwillingness of a participant to&#xD;
+             give written informed consent or comply with study protocol.&#xD;
+&#xD;
+             14. Adult female participants who are planning a pregnancy during the course of the&#xD;
+             trial.&#xD;
+&#xD;
+             Adult Stage 1-Specific Inclusion Criterion 5. Negative or suboptimal serologic&#xD;
+             response to initial COVID-19 vaccine regimen, defined as an Elecsys® Anti-SARS-CoV-2 S&#xD;
+             result ≤200 U/mL, at Screening visit.&#xD;
+&#xD;
+          1. Initial COVID-19 vaccine regimen is defined as either:&#xD;
+&#xD;
+        i.2 doses of the Pfizer-BioNTech COVID-19 Vaccine ii. 2 doses of the Moderna COVID-19&#xD;
+        Vaccine&#xD;
+&#xD;
+        Adult Stage 1-Specific Exclusion Criterion 7. Receipt of a COVID-19 vaccine booster prior&#xD;
+        to Screening with the Moderna COVID-19 Vaccine, Pfizer-BioNTech COVID-19 Vaccine, or&#xD;
+        Janssen COVID-19 Vaccine.&#xD;
+&#xD;
+        Adult Stage 2 (Newly Recruited)-Specific Inclusion Criteria 2. History of severe allergic&#xD;
+        reaction to the COVID-19 vaccine, or to any component of the COVID-19 vaccine, that is to&#xD;
+        be administered in Stage 2, including polysorbate for participants receiving the Sanofi-GSK&#xD;
+        COVID-19 Vaccine, or to PEG.&#xD;
+&#xD;
+        5. Negative or suboptimal serologic response to a previous COVID 19 vaccine administration&#xD;
+        in one of the qualifying regimens, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD) negative&#xD;
+        result or positive result of ≤200 U/mL, or a low immune response, defined as an Elecsys®&#xD;
+        Anti-SARS-CoV-2 S (RBD) result of ≤2500 U/mL, within 4 weeks of the Stage 2 Baseline/Week 0&#xD;
+        visit. The regimens of COVID-19 vaccination that qualify are as follows:&#xD;
+&#xD;
+          1. 3 doses of the Pfizer-BioNTech COVID-19 Vaccine&#xD;
+&#xD;
+          2. 3 doses of the Moderna COVID-19 Vaccine&#xD;
+&#xD;
+          3. 2 doses of the Janssen COVID-19 Vaccine&#xD;
+&#xD;
+          4. 4 or more doses of a single mRNA vaccine (Pfizer-BioNTech COVID-19 Vaccine OR Moderna&#xD;
+             COVID-19 Vaccine)&#xD;
+&#xD;
+          5. 3 or more doses of a mixture of mRNA vaccines (Pfizer-BioNTech COVID-19 Vaccine OR&#xD;
+             Moderna COVID-19 Vaccine)&#xD;
+&#xD;
+        Adult Stage 2 (Newly Recruited)-Specific Exclusion Criteria:&#xD;
+&#xD;
+        7. Receipt of a mixture of Janssen COVID-19 vaccines and mRNA COVID-19 vaccines (in any&#xD;
+        order or combination) prior to Stage 2 Screening.&#xD;
+&#xD;
+        Adult Stage 2 (Rollover)-Specific Inclusion Criteria:&#xD;
+&#xD;
+        Individuals who were previously enrolled in Adult Stage 1 or Adult Stage 2 will have met&#xD;
+        some inclusion and exclusion criteria at that time. Only a subset of the criteria for&#xD;
+        (re-)entering Adult Stage 2 will be assessed in rollover participants at the time of&#xD;
+        screening for Stage 2.&#xD;
+&#xD;
+        Individuals who meet all of the following criteria are eligible to (re )enter Adult Stage&#xD;
+        2:&#xD;
+&#xD;
+        2. History of severe allergic reaction to the COVID-19 vaccine, or to any component of the&#xD;
+        COVID-19 vaccine, that is to be administered in Stage 2, including polysorbate for&#xD;
+        participants receiving the Sanofi-GSK COVID-19 Vaccine, or to PEG.&#xD;
+&#xD;
+        5. Negative or suboptimal serologic response to a previous COVID 19 vaccine administration&#xD;
+        in one of the qualifying regimens, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD) negative&#xD;
+        result or positive result of ≤200 U/mL, or a low immune response, defined as an Elecsys®&#xD;
+        Anti-SARS-CoV-2 S (RBD) result of ≤2500 U/mL, within 4 weeks of the Stage 2 Baseline/Week 0&#xD;
+        visit. The regimens of COVID-19 vaccination that qualify are as follows:&#xD;
+&#xD;
+        a. 3 doses of the Pfizer-BioNTech COVID-19 Vaccine b. 3 doses of the Moderna COVID-19&#xD;
+        Vaccine c. 2 doses of the Janssen COVID-19 Vaccine d. 4 doses of a combination of mRNA&#xD;
+        vaccines (i.e., Pfizer-BioNTech COVID-19 Vaccine, Moderna COVID-19 Vaccine)&#xD;
+&#xD;
+        General Pediatric Inclusion Criteria&#xD;
+&#xD;
+          1. Individuals 2-17 years of age that meet classification criteria for SLE, JIA, POMS, or&#xD;
+             JDM. Note: Juvenile idiopathic arthritis includes the following conditions:&#xD;
+             polyarticular JIA (both RF + and -), oligoarticular persistent and oligoarticular&#xD;
+             extended JIA, psoriatic arthritis, and enthesitis related JIA.&#xD;
+&#xD;
+               1. Participants must meet the 2017 EULAR/ACR classification criteria for adult and&#xD;
+                  juvenile idiopathic inflammatory myopathies and their major subgroups, the&#xD;
+                  International League of Associations for Rheumatology (ILAR) classification for&#xD;
+                  JIA, the 2017 McDonald criteria for MS, or the Bohan and Peter criteria or the&#xD;
+                  2017 EULAR/ACR classification criteria for JDM.&#xD;
+&#xD;
+               2. If a participant has been diagnosed with more than one autoimmune disease, the&#xD;
+                  participant will be assessed based on the disease that is selected for study&#xD;
+                  entry.&#xD;
+&#xD;
+          2. Parents/guardians of all pediatric participants and participants ages 14 - 17 must be&#xD;
+             willing and able to sign informed consent. Participants ages 7-13 must be willing and&#xD;
+             able to sign assent.&#xD;
+&#xD;
+        5. Must be currently taking one of the following IS medications with or without additional&#xD;
+        disease-related medications: MMF (minimum of 250 mg per day)/MPA (minimum of 360 mg per&#xD;
+        day), MTX (minimum of 5 mg per week), or B cell depleting agents within the past 18 months&#xD;
+        (such as rituximab, ocrelizumab, or ofatumumab).&#xD;
+&#xD;
+          1. If taking MMF/MPA or MTX, the participant must have initiated therapy at least 8 weeks&#xD;
+             prior to randomization and be taking the same medications (regardless of dose) as at&#xD;
+             the time of the initial COVID-19 vaccine regimen. Note: Participants who withheld&#xD;
+             their IS medications around their initial vaccinations are eligible to participate.&#xD;
+&#xD;
+          2. If enrolling in the BCDT cohort, participant must have received an anti-CD20 or an&#xD;
+             anti-CD19 BCDT in the past 18 months.&#xD;
+&#xD;
+             6. No changes in background IS medications, including MMF/MPA or MTX, in the 8 weeks&#xD;
+             prior to Screening, excluding the following:&#xD;
+&#xD;
+        a. HCQ, b. Intraarticular steroids, c. The addition of prednisone at &lt;0.15mg/kg/dose per&#xD;
+        day or prednisone at any dose when given for ≤3 days, and d. Corticosteroid bursts for&#xD;
+        non-autoimmune disease-related conditions, such as asthma or COPD, are permitted&#xD;
+&#xD;
+        General Pediatric Exclusion Criteria 1. Inability or unwillingness of a participant to give&#xD;
+        assent or of a parent/guardian to give written informed consent, or of either to comply&#xD;
+        with study protocol.&#xD;
+&#xD;
+        Pediatric Stage 1-Specific Inclusion Criteria:&#xD;
+&#xD;
+        4. Negative or suboptimal serologic response to initial EUA-authorized or FDA-approved&#xD;
+        COVID-19 vaccine doses, defined as an Elecsys® Anti-SARS-CoV-2 S result ≤200 U/mL, or a low&#xD;
+        immune response, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD) result of ≤2500 U/mL,&#xD;
+        within 4 weeks of the Stage 1 Baseline/Week 0 visit&#xD;
+&#xD;
+        Initial COVID-19 vaccine regimen is defined as:&#xD;
+&#xD;
+        i. Pfizer-BioNTech COVID-19 Vaccine (2 through 4 years of age): 3 age-appropriate doses ii.&#xD;
+        Pfizer-BioNTech COVID-19 Vaccine (5 through 17 years of age): 2 age-appropriate doses iii.&#xD;
+        Moderna COVID-19 Vaccine (2 through 17 years of age): 2 age-appropriate doses.&#xD;
+&#xD;
+        Pediatric Stage 1-Specific Exclusion Criteria:&#xD;
+&#xD;
+        Individuals who meet any of these criteria are not eligible for randomization/allocation as&#xD;
+        participants in the pediatric portion of the study:&#xD;
+&#xD;
+        7. Receipt of a COVID-19 vaccine booster prior to Screening.&#xD;
+&#xD;
+        Pediatric Stage 2 (Newly Recruited)-Specific Inclusion Criteria 5. Negative or suboptimal&#xD;
+        serologic response to homologous doses of COVID-19 vaccine in one of the qualifying&#xD;
+        regimens, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD) negative result or positive result&#xD;
+        of ≤200 U/mL, or a low immune response, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD)&#xD;
+        result of ≤2500 U/mL, within 4 weeks of the Stage 2 Baseline/Week 0 visit. The regimens of&#xD;
+        COVID-19 vaccination that qualify are as follows: a. Pfizer-BioNTech COVID-19 Vaccine (2&#xD;
+        through 5 years of age): 4 full, age-appropriate doses of the Pfizer-BioNTech COVID-19&#xD;
+        Vaccine b. Pfizer-BioNTech COVID-19 Vaccine (5 through 17 years old): 3 full,&#xD;
+        age-appropriate doses of the Pfizer-BioNTech COVID-19 Vaccine Note: Participants who are 5&#xD;
+        years old and previously received the Pfizer-BioNTech COVID-19 Vaccine may have received&#xD;
+        either age-appropriate regimen.&#xD;
+&#xD;
+        c. Moderna COVID-19 Vaccine (12 through 17 years of age): 3 full, age-appropriate doses of&#xD;
+        the Moderna COVID-19 Vaccine&#xD;
+&#xD;
+        Pediatric Stage 2 (Newly Recruited)-Specific Exclusion Criteria:&#xD;
+&#xD;
+        7. Receipt of an additional heterologous COVID-19 vaccine dose prior to Stage 2 Screening,&#xD;
+        i.e., a participant cannot have received a mixture of mRNA vaccines.&#xD;
+&#xD;
+        Pediatric Stage 2 (Rollover)-Specific Inclusion Criteria:&#xD;
+&#xD;
+        5. Negative or suboptimal serologic response to a previous COVID-19 vaccine administration&#xD;
+        in one of the qualifying regimens, defined as an Elecsys® Anti-SARS-CoV-2 S (RBD) negative&#xD;
+        result or positive result of ≤200 U/mL, or a low immune response, defined as an Elecsys®&#xD;
+        Anti-SARS-CoV-2 S (RBD) result of ≤2500 U/mL, within 4 weeks of the Stage 2 Baseline/Week 0&#xD;
+        visit. The regimens of COVID-19 vaccination that qualify are as follows:&#xD;
+&#xD;
+          1. Pfizer-BioNTech COVID-19 Vaccine (2 through 5 years of age): 4 full, age-appropriate&#xD;
+             doses of the Pfizer-BioNTech COVID-19 Vaccine&#xD;
+&#xD;
+          2. Pfizer-BioNTech COVID-19 Vaccine (5 through 17 years old): 3 full, age-appropriate&#xD;
+             doses of the Pfizer-BioNTech COVID-19 Vaccine Note: Participants who are 5 years old&#xD;
+             and previously received the Pfizer-BioNTech COVID-19 Vaccine may have received either&#xD;
+             age-appropriate regimen.&#xD;
+&#xD;
+          3. Moderna COVID-19 Vaccine (12 through 17 years of age): 3 full, age-appropriate doses&#xD;
+             of the Moderna COVID-19 Vaccine&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>2 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Judith A. James, MD, PhD</last_name>
+    <role>Study Chair</role>
+    <affiliation>Arthritis and Clinical Immunology Program, Oklahoma Medical Research Foundation</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Meggan C. Mackay, MD, MS</last_name>
+    <role>Study Chair</role>
+    <affiliation>Center of Autoimmune Musculoskeletal and Hematopoietic Diseases, Feinstein Institute for Medical Research</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Dinesh Khanna, MBBS, MSc</last_name>
+    <role>Study Chair</role>
+    <affiliation>University of Michigan Health, Michigan Medicine</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Amit Bar-Or, MD, FRCP</last_name>
+    <role>Study Chair</role>
+    <affiliation>Center for Neuroinflammation and Neurotherapeutics, Perelman School of Medicine, University of Pennsylvania</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Virginia Pascual, MD</last_name>
+    <role>Study Chair</role>
+    <affiliation>Drukier Institute for Children's Health, Weill Cornell Medical College</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Stacy Ardoin, MD</last_name>
+    <role>Study Chair</role>
+    <affiliation>Nationwide Children's Hospital Rheumatology Department</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Natasha Mckerran Ruth, MD</last_name>
+    <role>Study Chair</role>
+    <affiliation>Medical University of South Carolina, Pediatric Rheumatology</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Tracey Wright, MD</last_name>
+    <role>Study Chair</role>
+    <affiliation>UT Southwestern Medical Center, Pediatric Rheumatology</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>UCLA Medical Center: Division of Rheumatology</name>
+      <address>
+        <city>Los Angeles</city>
+        <state>California</state>
+        <zip>90095</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Yale University School of Medicine: Rheumatology, Allergy &amp; Immunology</name>
+      <address>
+        <city>New Haven</city>
+        <state>Connecticut</state>
+        <zip>06519</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>The Emory Clinic: Division of Rheumatology</name>
+      <address>
+        <city>Atlanta</city>
+        <state>Georgia</state>
+        <zip>30322</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Indiana University Medical Center, Riley Hospital for Children</name>
+      <address>
+        <city>Indianapolis</city>
+        <state>Indiana</state>
+        <zip>46202</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Massachusetts General Hospital: Rheumatology, Allergy and Immunology, Center for Immunology and Inflammatory Diseases</name>
+      <address>
+        <city>Boston</city>
+        <state>Massachusetts</state>
+        <zip>02114</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Boston Children's Hospital: Department of Pediatrics, Rheumatology Program</name>
+      <address>
+        <city>Boston</city>
+        <state>Massachusetts</state>
+        <zip>02115</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Brigham &amp; Women's Hospital: Department of Medicine, Rheumatology, Immunology</name>
+      <address>
+        <city>Boston</city>
+        <state>Massachusetts</state>
+        <zip>02115</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Michigan Health System: Department of Internal Medicine, Division of Rheumatology</name>
+      <address>
+        <city>Ann Arbor</city>
+        <state>Michigan</state>
+        <zip>48109</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Washington University School of Medicine in St. Louis: Division of Rheumatology</name>
+      <address>
+        <city>Saint Louis</city>
+        <state>Missouri</state>
+        <zip>63110</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Feinstein Institute for Medical Research: Center for Autoimmune and Musculoskeletal Diseases</name>
+      <address>
+        <city>Manhasset</city>
+        <state>New York</state>
+        <zip>11030</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Feinstein Institute for Medical Research</name>
+      <address>
+        <city>Manhasset</city>
+        <state>New York</state>
+        <zip>11030</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>New York University Langone Medical Center: Department of Medicine, Division of Rheumatology</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10016</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Hospital for Special Surgery</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10021</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Columbia University Irving Medical Center: Department of Neurology, Multiple Sclerosis Center</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10032</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Rochester Medical Center</name>
+      <address>
+        <city>Rochester</city>
+        <state>New York</state>
+        <zip>14642</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Stony Brook University Hospital</name>
+      <address>
+        <city>Stony Brook</city>
+        <state>New York</state>
+        <zip>11794-8111</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of North Carolina Children's Hospital</name>
+      <address>
+        <city>Chapel Hill</city>
+        <state>North Carolina</state>
+        <zip>27599</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Duke University Medical Center: Division of Rheumatology and Immunology</name>
+      <address>
+        <city>Durham</city>
+        <state>North Carolina</state>
+        <zip>27710</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Cleveland Clinic</name>
+      <address>
+        <city>Cleveland</city>
+        <state>Ohio</state>
+        <zip>44195</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Nationwide Children's Hopspital</name>
+      <address>
+        <city>Columbus</city>
+        <state>Ohio</state>
+        <zip>43205</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Oklahoma Children's Hospital-Pediatrics Specialties Clinic</name>
+      <address>
+        <city>Oklahoma City</city>
+        <state>Oklahoma</state>
+        <zip>73104</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Oklahoma Medical Research Foundation: Arthritis and Clinical Immunology Research Program</name>
+      <address>
+        <city>Oklahoma City</city>
+        <state>Oklahoma</state>
+        <zip>73104</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Temple Health: Rheumatology</name>
+      <address>
+        <city>Philadelphia</city>
+        <state>Pennsylvania</state>
+        <zip>19104</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Pennsylvania Perelman Center for Advanced Medicine</name>
+      <address>
+        <city>Philadelphia</city>
+        <state>Pennsylvania</state>
+        <zip>19104</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Medical University of South Carolina, Nexus Research Center</name>
+      <address>
+        <city>Charleston</city>
+        <state>South Carolina</state>
+        <zip>29425</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Medical University of South Carolina, Shawn Jenkins Children's Hospital</name>
+      <address>
+        <city>Charleston</city>
+        <state>South Carolina</state>
+        <zip>29425</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>UT Southwestern (Peds)</name>
+      <address>
+        <city>Dallas</city>
+        <state>Texas</state>
+        <zip>75325</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Texas Houston Medical School: Division of Rheumatology and Clinical Immunogenetics</name>
+      <address>
+        <city>Houston</city>
+        <state>Texas</state>
+        <zip>77030</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Benaroya Research Institute at Virginia Mason: Internal Medicine</name>
+      <address>
+        <city>Seattle</city>
+        <state>Washington</state>
+        <zip>98101</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <link>
+    <url>https://www.autoimmunitycenters.org/</url>
+    <description>Autoimmunity Centers of Excellence (ACE)</description>
+  </link>
+  <link>
+    <url>https://www.niaid.nih.gov/</url>
+    <description>National Institute of Allergy and Infectious Diseases (NIAID)</description>
+  </link>
+  <link>
+    <url>https://www.niaid.nih.gov/about/dait</url>
+    <description>Division of Allergy, Immunology, and Transplantation (DAIT)</description>
+  </link>
+  <verification_date>May 2023</verification_date>
+  <study_first_submitted>August 6, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 6, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2021</study_first_posted>
+  <last_update_submitted>May 5, 2023</last_update_submitted>
+  <last_update_submitted_qc>May 5, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">May 8, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>SARS-CoV-2 Infection</keyword>
+  <keyword>COVID-19</keyword>
+  <keyword>autoimmune disease</keyword>
+  <keyword>non-responders to COVID-19 vaccination</keyword>
+  <keyword>suboptimal response to COVID-19 vaccination</keyword>
+  <keyword>COVID-19 booster vaccine</keyword>
+  <keyword>booster effects with autoimmune treatments</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>COVID-19</mesh_term>
+    <mesh_term>Arthritis</mesh_term>
+    <mesh_term>Arthritis, Juvenile</mesh_term>
+    <mesh_term>Dermatomyositis</mesh_term>
+    <mesh_term>Multiple Sclerosis</mesh_term>
+    <mesh_term>Lupus Erythematosus, Systemic</mesh_term>
+    <mesh_term>Scleroderma, Systemic</mesh_term>
+    <mesh_term>Pemphigus</mesh_term>
+    <mesh_term>Autoimmune Diseases</mesh_term>
+    <mesh_term>Sclerosis</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Mycophenolic Acid</mesh_term>
+    <mesh_term>Methotrexate</mesh_term>
+    <mesh_term>Vaccines</mesh_term>
+    <mesh_term>Immunosuppressive Agents</mesh_term>
+  </intervention_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>The plan is to share data upon completion of the study in: Immunology Database and Analysis Portal (ImmPort), a long-term archive of clinical and mechanistic data from DAIT-funded grants and contracts.</ipd_description>
+    <ipd_time_frame>On average, within 24 months after database lock for the trial.</ipd_time_frame>
+    <ipd_access_criteria>Open access.</ipd_access_criteria>
+    <ipd_url>https://www.immport.org/home</ipd_url>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

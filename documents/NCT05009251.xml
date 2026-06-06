@@ -1,0 +1,1483 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05009251</url>
+  </required_header>
+  <id_info>
+    <org_study_id>2021-0483</org_study_id>
+    <secondary_id>P30AG034532</secondary_id>
+    <nct_id>NCT05009251</nct_id>
+  </id_info>
+  <brief_title>Using Explainable AI Risk Predictions to Nudge Influenza Vaccine Uptake</brief_title>
+  <official_title>Using Explainable AI Risk Predictions to Nudge Influenza Vaccine Uptake</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>National Bureau of Economic Research, Inc.</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Geisinger Clinic</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Massachusetts Institute of Technology</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>National Institute on Aging (NIA)</agency>
+      <agency_class>NIH</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>National Bureau of Economic Research, Inc.</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The study team previously demonstrated that patients are more likely to receive flu vaccine&#xD;
+      after learning that they are at high risk for flu complications. Building on this past work,&#xD;
+      the present study will explore whether providing reasons that patients are considered high&#xD;
+      risk for flu complications (a) further increases the likelihood they will receive flu vaccine&#xD;
+      and (b) decreases the likelihood that they receive diagnoses of flu and/or flu-like symptoms&#xD;
+      in the ensuing flu season. It will also examine whether informing patients that their&#xD;
+      high-risk status was determined by analyzing their medical records or by an artificial&#xD;
+      intelligence (AI) / machine-learning (ML) algorithm analyzing their medical records will&#xD;
+      affect the likelihood of receiving the flu vaccine or diagnoses of flu and/or flu-like&#xD;
+      symptoms.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Geisinger has partnered with Medial EarlySign and developed an ML algorithm to identify&#xD;
+      patients at risk for serious (moderate to severe) flu-associated complications on the basis&#xD;
+      of their existing electronic health record (EHR) data. Geisinger will apply this algorithm to&#xD;
+      current patients during the 2021-22 flu season.&#xD;
+&#xD;
+      This study will evaluate the effect of contacting patients identified as high risk with&#xD;
+      special messages to encourage vaccination. These communications will inform patients they are&#xD;
+      at high risk with either (a) no additional explanation, (b) an explanation that this&#xD;
+      determination comes from an analysis of their medical records, along with a short list of the&#xD;
+      top factors from their medical record that explain their risk, and (c) the additional&#xD;
+      explanation that an AI or ML algorithm made this determination, along with a short list of&#xD;
+      the top factors from their medical record that explain their risk.&#xD;
+&#xD;
+      Included in the study will be current Geisinger patients 18+ years of age with no&#xD;
+      contraindications for flu vaccine and who have been assessed by the Medial algorithm and&#xD;
+      assigned a risk score. The primary study outcomes will be the rates of flu vaccination and&#xD;
+      flu diagnosis during the 2020-21 season by targeted patients.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">September 9, 2021</start_date>
+  <completion_date type="Actual">July 31, 2022</completion_date>
+  <primary_completion_date type="Actual">November 5, 2021</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <intervention_model_description>Patients from the high-risk sample will be randomly assigned to one of five arms:&#xD;
+No-Contact Control Arm&#xD;
+Reminder Control Arm&#xD;
+High Risk Only Arm&#xD;
+High Risk with Explanation Based on Medical Records Arm&#xD;
+High Risk with Explanation Based on Algorithm Arm</intervention_model_description>
+    <primary_purpose>Prevention</primary_purpose>
+    <masking>Single (Care Provider)</masking>
+    <masking_description>Providers who prescribe vaccination and diagnose conditions will not be randomized to study arms or informed of patient assignment. Although patients will not be explicitly informed which arm they have been randomized to, they will be aware of the messages they receive.</masking_description>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Flu Vaccination at 2 Weeks After Final Outreach Date</measure>
+    <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+    <description>Received flu vaccination</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Flu Vaccination at 9 Weeks After Final Outreach Date</measure>
+    <time_frame>Within 9 weeks of the final outreach date, 106 days (15.14 weeks) after the study start</time_frame>
+    <description>Received a flu vaccination</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Flu Diagnosis</measure>
+    <time_frame>8 months (between September 9, 2021 and April 30, 2022)</time_frame>
+    <description>Received a &quot;high confidence flu&quot; diagnosis (with positive polymerase chain reaction [PCR]/antigen/molecular test) and/or &quot;likely flu&quot; diagnosis (as assessed via International Classification of Disease [ICD] codes or Tamiflu administration or positive PCR/antigen/molecular test)&#xD;
+Note that &quot;likely flu&quot; is a superset of the &quot;high confidence flu&quot; diagnoses.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Flu Complications</measure>
+    <time_frame>11 months (between September 9, 2021 and July 31, 2022)</time_frame>
+    <description>Diagnosed with flu-related complications</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Healthcare Utilization</measure>
+    <time_frame>11 months (between September 9, 2021 and July 31, 2022)</time_frame>
+    <description>Visited ER, was hospitalized, or had flu-related insurance claims</description>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>Flu Vaccination at 2 Weeks After Final Outreach Date by Gender</measure>
+    <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+    <description>Received a flu vaccination</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Flu Vaccination at 2 Weeks After Final Outreach Date by Race</measure>
+    <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+    <description>Received Flu Vaccination</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Flu Vaccination at 2 Weeks After Final Outreach Date by Ethnicity</measure>
+    <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+    <description>Received flu vaccination</description>
+  </other_outcome>
+  <number_of_arms>5</number_of_arms>
+  <enrollment type="Actual">45061</enrollment>
+  <condition>Influenza</condition>
+  <condition>Vaccination</condition>
+  <condition>Health Promotion</condition>
+  <condition>Health Behavior</condition>
+  <condition>Risk Reduction</condition>
+  <arm_group>
+    <arm_group_label>No-Contact Control</arm_group_label>
+    <arm_group_type>No Intervention</arm_group_type>
+    <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Reminder Control</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>High Risk Only</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>High Risk with Explanation Based on Medical Records</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>High Risk with Explanation Based on Algorithm</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Reminder</intervention_name>
+    <description>Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+    <arm_group_label>High Risk Only</arm_group_label>
+    <arm_group_label>High Risk with Explanation Based on Algorithm</arm_group_label>
+    <arm_group_label>High Risk with Explanation Based on Medical Records</arm_group_label>
+    <arm_group_label>Reminder Control</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Risk reduction</intervention_name>
+    <description>Mailed letter, SMS, and/or patient portal message</description>
+    <arm_group_label>High Risk Only</arm_group_label>
+    <arm_group_label>High Risk with Explanation Based on Algorithm</arm_group_label>
+    <arm_group_label>High Risk with Explanation Based on Medical Records</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Medical records-based recommendation</intervention_name>
+    <description>Mailed letter, SMS, and/or patient portal message</description>
+    <arm_group_label>High Risk with Explanation Based on Algorithm</arm_group_label>
+    <arm_group_label>High Risk with Explanation Based on Medical Records</arm_group_label>
+    <other_name>Credibility</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Algorithm-based recommendation</intervention_name>
+    <description>Mailed letter, SMS, and/or patient portal message</description>
+    <arm_group_label>High Risk with Explanation Based on Algorithm</arm_group_label>
+    <other_name>Credibility</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Aged 18 or older&#xD;
+&#xD;
+          -  Current Geisinger patient at the time of study&#xD;
+&#xD;
+          -  Falls in the top 10% of patients at highest risk, as identified by the&#xD;
+             flu-complication risk scores of machine learning algorithm (which operates on coded&#xD;
+             EHR data)&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Has contraindications for flu vaccination&#xD;
+&#xD;
+          -  Has opted out of receiving communications from Geisinger via all of the modalities&#xD;
+             being tested&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Michelle N Meyer, PhD JD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Geisinger Clinic</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Christopher F Chabris, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Geisinger Clinic</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Geisinger Clinic</name>
+      <address>
+        <city>Danville</city>
+        <state>Pennsylvania</state>
+        <zip>17822</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>December 2022</verification_date>
+  <study_first_submitted>August 4, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 14, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 17, 2021</study_first_posted>
+  <results_first_submitted>November 4, 2022</results_first_submitted>
+  <results_first_submitted_qc>December 20, 2022</results_first_submitted_qc>
+  <results_first_posted type="Actual">January 12, 2023</results_first_posted>
+  <last_update_submitted>December 20, 2022</last_update_submitted>
+  <last_update_submitted_qc>December 20, 2022</last_update_submitted_qc>
+  <last_update_posted type="Actual">January 12, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Flu Vaccine</keyword>
+  <keyword>Choice Architecture</keyword>
+  <keyword>Machine Learning</keyword>
+  <keyword>Perceived Credibility</keyword>
+  <keyword>Personalized Risk Factors</keyword>
+  <keyword>Flu Complications</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Influenza, Human</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>Data with no personally identifiable information will be made available to other researchers on the Open Science Framework for transparency. This will include the essential data and code needed to replicate the analysis that yielded reported findings.</ipd_description>
+    <ipd_info_type>Study Protocol</ipd_info_type>
+    <ipd_info_type>Statistical Analysis Plan (SAP)</ipd_info_type>
+    <ipd_info_type>Clinical Study Report (CSR)</ipd_info_type>
+    <ipd_info_type>Analytic Code</ipd_info_type>
+    <ipd_time_frame>By the paper's online publication date. Data will remain available for as long as the Open Science Framework hosts it.</ipd_time_frame>
+    <ipd_access_criteria>The data on the Open Science Framework will be open to anyone requesting that information.</ipd_access_criteria>
+    <ipd_url>http://osf.io</ipd_url>
+  </patient_data>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Study Protocol</document_type>
+      <document_has_protocol>Yes</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>No</document_has_sap>
+      <document_date>June 28, 2021</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/51/NCT05009251/Prot_001.pdf</document_url>
+    </provided_document>
+    <provided_document>
+      <document_type>Statistical Analysis Plan</document_type>
+      <document_has_protocol>No</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>Yes</document_has_sap>
+      <document_date>November 10, 2021</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/51/NCT05009251/SAP_000.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+
+  <clinical_results>
+
+    <participant_flow>
+      <group_list>
+        <group group_id="P1">
+          <title>No-Contact Control</title>
+          <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+        </group>
+        <group group_id="P2">
+          <title>Reminder Control</title>
+          <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+        </group>
+        <group group_id="P3">
+          <title>High Risk Only</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="P4">
+          <title>High Risk With Explanation Based on Medical Records</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="P5">
+          <title>High Risk With Explanation Based on Algorithm</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+      </group_list>
+      <period_list>
+        <period>
+          <title>Overall Study</title>
+          <milestone_list>
+            <milestone>
+              <title>STARTED</title>
+              <participants_list>
+                <participants group_id="P1" count="9017"/>
+                <participants group_id="P2" count="9013"/>
+                <participants group_id="P3" count="9011"/>
+                <participants group_id="P4" count="9003"/>
+                <participants group_id="P5" count="9017"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="8892"/>
+                <participants group_id="P2" count="8886"/>
+                <participants group_id="P3" count="8868"/>
+                <participants group_id="P4" count="8864"/>
+                <participants group_id="P5" count="8883"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>NOT COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="125"/>
+                <participants group_id="P2" count="127"/>
+                <participants group_id="P3" count="143"/>
+                <participants group_id="P4" count="139"/>
+                <participants group_id="P5" count="134"/>
+              </participants_list>
+            </milestone>
+          </milestone_list>
+          <drop_withdraw_reason_list>
+            <drop_withdraw_reason>
+              <title>Protocol Violation</title>
+              <participants_list>
+                <participants group_id="P1" count="100"/>
+                <participants group_id="P2" count="105"/>
+                <participants group_id="P3" count="119"/>
+                <participants group_id="P4" count="120"/>
+                <participants group_id="P5" count="119"/>
+              </participants_list>
+            </drop_withdraw_reason>
+            <drop_withdraw_reason>
+              <title>Death</title>
+              <participants_list>
+                <participants group_id="P1" count="25"/>
+                <participants group_id="P2" count="22"/>
+                <participants group_id="P3" count="24"/>
+                <participants group_id="P4" count="19"/>
+                <participants group_id="P5" count="15"/>
+              </participants_list>
+            </drop_withdraw_reason>
+          </drop_withdraw_reason_list>
+        </period>
+      </period_list>
+    </participant_flow>
+
+    <baseline>
+      <group_list>
+        <group group_id="B1">
+          <title>No-Contact Control</title>
+          <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+        </group>
+        <group group_id="B2">
+          <title>Reminder Control</title>
+          <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+        </group>
+        <group group_id="B3">
+          <title>High Risk Only</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="B4">
+          <title>High Risk With Explanation Based on Medical Records</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="B5">
+          <title>High Risk With Explanation Based on Algorithm</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="B6">
+          <title>Total</title>
+          <description>Total of all reporting groups</description>
+        </group>
+      </group_list>
+      <analyzed_list>
+        <analyzed>
+          <units>Participants</units>
+          <scope>Overall</scope>
+          <count_list>
+            <count group_id="B1" value="9017"/>
+            <count group_id="B2" value="9013"/>
+            <count group_id="B3" value="9011"/>
+            <count group_id="B4" value="9003"/>
+            <count group_id="B5" value="9017"/>
+            <count group_id="B6" value="45061"/>
+          </count_list>
+        </analyzed>
+      </analyzed_list>
+      <measure_list>
+        <measure>
+          <title>Age, Customized</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>&gt;=18 years and &lt;65</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="6018"/>
+                    <measurement group_id="B2" value="5984"/>
+                    <measurement group_id="B3" value="6049"/>
+                    <measurement group_id="B4" value="6001"/>
+                    <measurement group_id="B5" value="6004"/>
+                    <measurement group_id="B6" value="30056"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>&gt;=65</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="2999"/>
+                    <measurement group_id="B2" value="3029"/>
+                    <measurement group_id="B3" value="2962"/>
+                    <measurement group_id="B4" value="3002"/>
+                    <measurement group_id="B5" value="3013"/>
+                    <measurement group_id="B6" value="15005"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Sex: Female, Male</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Female</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="6038"/>
+                    <measurement group_id="B2" value="6121"/>
+                    <measurement group_id="B3" value="6107"/>
+                    <measurement group_id="B4" value="6086"/>
+                    <measurement group_id="B5" value="6140"/>
+                    <measurement group_id="B6" value="30492"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Male</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="2979"/>
+                    <measurement group_id="B2" value="2892"/>
+                    <measurement group_id="B3" value="2904"/>
+                    <measurement group_id="B4" value="2917"/>
+                    <measurement group_id="B5" value="2877"/>
+                    <measurement group_id="B6" value="14569"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Ethnicity (NIH/OMB)</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Hispanic or Latino</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="381"/>
+                    <measurement group_id="B2" value="351"/>
+                    <measurement group_id="B3" value="374"/>
+                    <measurement group_id="B4" value="353"/>
+                    <measurement group_id="B5" value="365"/>
+                    <measurement group_id="B6" value="1824"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Not Hispanic or Latino</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="8608"/>
+                    <measurement group_id="B2" value="8635"/>
+                    <measurement group_id="B3" value="8607"/>
+                    <measurement group_id="B4" value="8627"/>
+                    <measurement group_id="B5" value="8630"/>
+                    <measurement group_id="B6" value="43107"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Unknown or Not Reported</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="28"/>
+                    <measurement group_id="B2" value="27"/>
+                    <measurement group_id="B3" value="30"/>
+                    <measurement group_id="B4" value="23"/>
+                    <measurement group_id="B5" value="22"/>
+                    <measurement group_id="B6" value="130"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Race/Ethnicity, Customized</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>American Indian or Alaska Native</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="11"/>
+                    <measurement group_id="B2" value="19"/>
+                    <measurement group_id="B3" value="14"/>
+                    <measurement group_id="B4" value="16"/>
+                    <measurement group_id="B5" value="16"/>
+                    <measurement group_id="B6" value="76"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Asian</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="27"/>
+                    <measurement group_id="B2" value="21"/>
+                    <measurement group_id="B3" value="23"/>
+                    <measurement group_id="B4" value="26"/>
+                    <measurement group_id="B5" value="27"/>
+                    <measurement group_id="B6" value="124"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Native Hawaiian or Other Pacific Islander</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="15"/>
+                    <measurement group_id="B2" value="12"/>
+                    <measurement group_id="B3" value="12"/>
+                    <measurement group_id="B4" value="16"/>
+                    <measurement group_id="B5" value="20"/>
+                    <measurement group_id="B6" value="75"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Black or African American</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="348"/>
+                    <measurement group_id="B2" value="286"/>
+                    <measurement group_id="B3" value="300"/>
+                    <measurement group_id="B4" value="330"/>
+                    <measurement group_id="B5" value="300"/>
+                    <measurement group_id="B6" value="1564"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>White</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="8596"/>
+                    <measurement group_id="B2" value="8660"/>
+                    <measurement group_id="B3" value="8648"/>
+                    <measurement group_id="B4" value="8602"/>
+                    <measurement group_id="B5" value="8636"/>
+                    <measurement group_id="B6" value="43142"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Unknown or Not Reported</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="20"/>
+                    <measurement group_id="B2" value="15"/>
+                    <measurement group_id="B3" value="14"/>
+                    <measurement group_id="B4" value="13"/>
+                    <measurement group_id="B5" value="18"/>
+                    <measurement group_id="B6" value="80"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </measure_list>
+    </baseline>
+
+    <outcome_list>
+      <outcome>
+        <type>Primary</type>
+        <title>Flu Vaccination at 2 Weeks After Final Outreach Date</title>
+        <description>Received flu vaccination</description>
+        <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+        <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>No-Contact Control</title>
+            <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+          </group>
+          <group group_id="O2">
+            <title>Reminder Control</title>
+            <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+          </group>
+          <group group_id="O3">
+            <title>High Risk Only</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O4">
+            <title>High Risk With Explanation Based on Medical Records</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O5">
+            <title>High Risk With Explanation Based on Algorithm</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Flu Vaccination at 2 Weeks After Final Outreach Date</title>
+          <description>Received flu vaccination</description>
+          <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="8466"/>
+                <count group_id="O2" value="8522"/>
+                <count group_id="O3" value="8498"/>
+                <count group_id="O4" value="8470"/>
+                <count group_id="O5" value="8525"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Not Vaccinated</title>
+                  <measurement_list>
+                    <measurement group_id="O1" value="5798"/>
+                    <measurement group_id="O2" value="5715"/>
+                    <measurement group_id="O3" value="5560"/>
+                    <measurement group_id="O4" value="5583"/>
+                    <measurement group_id="O5" value="5662"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Vaccinated</title>
+                  <measurement_list>
+                    <measurement group_id="O1" value="2668"/>
+                    <measurement group_id="O2" value="2807"/>
+                    <measurement group_id="O3" value="2938"/>
+                    <measurement group_id="O4" value="2887"/>
+                    <measurement group_id="O5" value="2863"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <analysis_list>
+          <analysis>
+            <group_id_list>
+              <group_id>O2</group_id>
+              <group_id>O3</group_id>
+              <group_id>O4</group_id>
+              <group_id>O5</group_id>
+            </group_id_list>
+            <groups_desc>This analysis compared groups that were informed they were high risk (High Risk Only, High Risk Based on Medical Records, High Risk Based on Algorithm) to Reminder Control patients who were sent messages that did not disclose their risk status. Null hypothesis: messages that inform patients they are high risk do not increase flu vaccination rate vs. messages that do not disclose risk status; Alternative hypothesis: messages that inform patients they are high risk increase flu vaccination rate.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.054</p_value>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O1</group_id>
+              <group_id>O3</group_id>
+              <group_id>O4</group_id>
+              <group_id>O5</group_id>
+            </group_id_list>
+            <groups_desc>This analysis compared groups that were informed they were high risk (High Risk Only, High Risk Based on Medical Records, High Risk Based on Algorithm) to No-Contact Control patients who were not sent messages. Null hypothesis: messages that inform patients they are high risk do not increase flu vaccination rate relative to no messages; Alternative hypothesis: messages that inform patients they are high risk increase flu vaccination rate.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>&lt;.001</p_value>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O3</group_id>
+              <group_id>O4</group_id>
+              <group_id>O5</group_id>
+            </group_id_list>
+            <groups_desc>This analysis compared groups who received messages including risk reasons (High Risk Based on Medical Records, High Risk Based on Algorithm) to messages that mentioned patients' risk status but do not include reasons (High Risk Only). Null hypothesis: messages that include risk reasons do not increase flu vaccination rate relative to high-risk messages that do not include risk reasons; Alternative hypothesis: messages including risk reasons are more effective at increasing vaccination rates.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.240</p_value>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O1</group_id>
+              <group_id>O2</group_id>
+            </group_id_list>
+            <groups_desc>Null hypothesis: flu-shot messages that do not mention high-risk status do not increase vaccination relative to no messages; Alternative hypothesis: flu shot messages that do not mention high-risk status increase flu shots relative to no messages.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.047</p_value>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O3</group_id>
+              <group_id>O4</group_id>
+            </group_id_list>
+            <groups_desc>Null hypothesis: High Risk Only and High Risk Based on Medical Records messages are equally effective at promoting flu vaccinations; Alternative hypothesis: there is a difference in effectiveness between High Risk Only and High Risk Based on Medical Records.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.781</p_value>
+            <p_value_desc>Pairwise comparisons between high-risk messages (Analyses 5, 6 and 7) were analyzed in the same regression. Reported p-values were adjusted using Tukey's HSD test.</p_value_desc>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O3</group_id>
+              <group_id>O5</group_id>
+            </group_id_list>
+            <groups_desc>Null hypothesis: High Risk Only and High Risk Based on Algorithm messages are equally effective at promoting flu vaccinations; Alternative hypothesis: there is a difference in effectiveness between High Risk Only and High Risk Based on Algorithm.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.361</p_value>
+            <p_value_desc>Pairwise comparisons between high-risk messages (Analyses 5, 6 and 7) were analyzed in the same regression. Reported p-values were adjusted using Tukey's HSD test.</p_value_desc>
+            <method>Regression, Linear</method>
+          </analysis>
+          <analysis>
+            <group_id_list>
+              <group_id>O4</group_id>
+              <group_id>O5</group_id>
+            </group_id_list>
+            <groups_desc>Null hypothesis: High Risk Based on Medical Records and High Risk Based on Algorithm messages are equally effective at promoting flu vaccinations; Alternative hypothesis: there is a difference in effectiveness between High Risk Based on Medical Records and High Risk Based on Algorithm.</groups_desc>
+            <non_inferiority_type>Superiority</non_inferiority_type>
+            <p_value>.770</p_value>
+            <p_value_desc>Pairwise comparisons between high-risk messages (Analyses 5, 6 and 7) were analyzed in the same regression. Reported p-values were adjusted using Tukey's HSD test.</p_value_desc>
+            <method>Regression, Linear</method>
+          </analysis>
+        </analysis_list>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Flu Vaccination at 9 Weeks After Final Outreach Date</title>
+        <description>Received a flu vaccination</description>
+        <time_frame>Within 9 weeks of the final outreach date, 106 days (15.14 weeks) after the study start</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>No-Contact Control</title>
+            <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+          </group>
+          <group group_id="O2">
+            <title>Reminder Control</title>
+            <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+          </group>
+          <group group_id="O3">
+            <title>High Risk Only</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O4">
+            <title>High Risk With Explanation Based on Medical Records</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O5">
+            <title>High Risk With Explanation Based on Algorithm</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Flu Vaccination at 9 Weeks After Final Outreach Date</title>
+          <description>Received a flu vaccination</description>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="8466"/>
+                <count group_id="O2" value="8522"/>
+                <count group_id="O3" value="8498"/>
+                <count group_id="O4" value="8470"/>
+                <count group_id="O5" value="8525"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Not Vaccinated</title>
+                  <measurement_list>
+                    <measurement group_id="O1" value="5180"/>
+                    <measurement group_id="O2" value="5093"/>
+                    <measurement group_id="O3" value="4973"/>
+                    <measurement group_id="O4" value="4935"/>
+                    <measurement group_id="O5" value="5076"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Vaccinated</title>
+                  <measurement_list>
+                    <measurement group_id="O1" value="3286"/>
+                    <measurement group_id="O2" value="3429"/>
+                    <measurement group_id="O3" value="3525"/>
+                    <measurement group_id="O4" value="3535"/>
+                    <measurement group_id="O5" value="3449"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Flu Diagnosis</title>
+        <description>Received a &quot;high confidence flu&quot; diagnosis (with positive polymerase chain reaction [PCR]/antigen/molecular test) and/or &quot;likely flu&quot; diagnosis (as assessed via International Classification of Disease [ICD] codes or Tamiflu administration or positive PCR/antigen/molecular test)&#xD;
+Note that &quot;likely flu&quot; is a superset of the &quot;high confidence flu&quot; diagnoses.</description>
+        <time_frame>8 months (between September 9, 2021 and April 30, 2022)</time_frame>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Flu Complications</title>
+        <description>Diagnosed with flu-related complications</description>
+        <time_frame>11 months (between September 9, 2021 and July 31, 2022)</time_frame>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Healthcare Utilization</title>
+        <description>Visited ER, was hospitalized, or had flu-related insurance claims</description>
+        <time_frame>11 months (between September 9, 2021 and July 31, 2022)</time_frame>
+      </outcome>
+      <outcome>
+        <type>Other Pre-specified</type>
+        <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Gender</title>
+        <description>Received a flu vaccination</description>
+        <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+        <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>No-Contact Control</title>
+            <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+          </group>
+          <group group_id="O2">
+            <title>Reminder Control</title>
+            <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+          </group>
+          <group group_id="O3">
+            <title>High Risk Only</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O4">
+            <title>High Risk With Explanation Based on Medical Records</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O5">
+            <title>High Risk With Explanation Based on Algorithm</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Gender</title>
+          <description>Received a flu vaccination</description>
+          <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="8466"/>
+                <count group_id="O2" value="8522"/>
+                <count group_id="O3" value="8498"/>
+                <count group_id="O4" value="8470"/>
+                <count group_id="O5" value="8525"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <title>Female</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="5670"/>
+                    <count group_id="O2" value="5794"/>
+                    <count group_id="O3" value="5746"/>
+                    <count group_id="O4" value="5740"/>
+                    <count group_id="O5" value="5816"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="1740"/>
+                    <measurement group_id="O2" value="1840"/>
+                    <measurement group_id="O3" value="1933"/>
+                    <measurement group_id="O4" value="1878"/>
+                    <measurement group_id="O5" value="1933"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Male</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="2796"/>
+                    <count group_id="O2" value="2728"/>
+                    <count group_id="O3" value="2752"/>
+                    <count group_id="O4" value="2730"/>
+                    <count group_id="O5" value="2709"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="928"/>
+                    <measurement group_id="O2" value="967"/>
+                    <measurement group_id="O3" value="1005"/>
+                    <measurement group_id="O4" value="1009"/>
+                    <measurement group_id="O5" value="930"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Other Pre-specified</type>
+        <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Race</title>
+        <description>Received Flu Vaccination</description>
+        <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+        <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>No-Contact Control</title>
+            <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+          </group>
+          <group group_id="O2">
+            <title>Reminder Control</title>
+            <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+          </group>
+          <group group_id="O3">
+            <title>High Risk Only</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O4">
+            <title>High Risk With Explanation Based on Medical Records</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O5">
+            <title>High Risk With Explanation Based on Algorithm</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Race</title>
+          <description>Received Flu Vaccination</description>
+          <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="8466"/>
+                <count group_id="O2" value="8522"/>
+                <count group_id="O3" value="8498"/>
+                <count group_id="O4" value="8470"/>
+                <count group_id="O5" value="8525"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <title>American Indian or Alaska Native</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="11"/>
+                    <count group_id="O2" value="16"/>
+                    <count group_id="O3" value="10"/>
+                    <count group_id="O4" value="16"/>
+                    <count group_id="O5" value="15"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="2"/>
+                    <measurement group_id="O2" value="3"/>
+                    <measurement group_id="O3" value="1"/>
+                    <measurement group_id="O4" value="2"/>
+                    <measurement group_id="O5" value="7"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Asian</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="26"/>
+                    <count group_id="O2" value="18"/>
+                    <count group_id="O3" value="22"/>
+                    <count group_id="O4" value="24"/>
+                    <count group_id="O5" value="26"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="8"/>
+                    <measurement group_id="O2" value="5"/>
+                    <measurement group_id="O3" value="7"/>
+                    <measurement group_id="O4" value="12"/>
+                    <measurement group_id="O5" value="7"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Black</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="337"/>
+                    <count group_id="O2" value="277"/>
+                    <count group_id="O3" value="284"/>
+                    <count group_id="O4" value="316"/>
+                    <count group_id="O5" value="290"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="67"/>
+                    <measurement group_id="O2" value="51"/>
+                    <measurement group_id="O3" value="68"/>
+                    <measurement group_id="O4" value="61"/>
+                    <measurement group_id="O5" value="49"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Native Hawaiian or Other Pacific Islander</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="14"/>
+                    <count group_id="O2" value="12"/>
+                    <count group_id="O3" value="10"/>
+                    <count group_id="O4" value="15"/>
+                    <count group_id="O5" value="17"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="4"/>
+                    <measurement group_id="O2" value="1"/>
+                    <measurement group_id="O3" value="1"/>
+                    <measurement group_id="O4" value="6"/>
+                    <measurement group_id="O5" value="3"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Unknown</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="20"/>
+                    <count group_id="O2" value="14"/>
+                    <count group_id="O3" value="14"/>
+                    <count group_id="O4" value="13"/>
+                    <count group_id="O5" value="14"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="1"/>
+                    <measurement group_id="O2" value="5"/>
+                    <measurement group_id="O3" value="4"/>
+                    <measurement group_id="O4" value="5"/>
+                    <measurement group_id="O5" value="1"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>White</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="8058"/>
+                    <count group_id="O2" value="8185"/>
+                    <count group_id="O3" value="8158"/>
+                    <count group_id="O4" value="8086"/>
+                    <count group_id="O5" value="8163"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="2586"/>
+                    <measurement group_id="O2" value="2742"/>
+                    <measurement group_id="O3" value="2857"/>
+                    <measurement group_id="O4" value="2801"/>
+                    <measurement group_id="O5" value="2796"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Other Pre-specified</type>
+        <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Ethnicity</title>
+        <description>Received flu vaccination</description>
+        <time_frame>Within 2 weeks of the final outreach date, 57 days (8.14 weeks) after the study start</time_frame>
+        <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>No-Contact Control</title>
+            <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+          </group>
+          <group group_id="O2">
+            <title>Reminder Control</title>
+            <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+          </group>
+          <group group_id="O3">
+            <title>High Risk Only</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O4">
+            <title>High Risk With Explanation Based on Medical Records</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+          <group group_id="O5">
+            <title>High Risk With Explanation Based on Algorithm</title>
+            <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Flu Vaccination at 2 Weeks After Final Outreach Date by Ethnicity</title>
+          <description>Received flu vaccination</description>
+          <population>Patients were excluded from analyses if they died before or during the study, if they were contraindicated for flu vaccine, if they were sent protective risk reasons, or if they were vaccinated prior to the study beginning. See the Statistical Analysis Plan for more information on exclusions.</population>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="8466"/>
+                <count group_id="O2" value="8522"/>
+                <count group_id="O3" value="8498"/>
+                <count group_id="O4" value="8470"/>
+                <count group_id="O5" value="8525"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <title>Hispanic or Latino</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="362"/>
+                    <count group_id="O2" value="335"/>
+                    <count group_id="O3" value="355"/>
+                    <count group_id="O4" value="336"/>
+                    <count group_id="O5" value="347"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="76"/>
+                    <measurement group_id="O2" value="76"/>
+                    <measurement group_id="O3" value="68"/>
+                    <measurement group_id="O4" value="78"/>
+                    <measurement group_id="O5" value="71"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Not Hispanic or Latino</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="8076"/>
+                    <count group_id="O2" value="8160"/>
+                    <count group_id="O3" value="8116"/>
+                    <count group_id="O4" value="8113"/>
+                    <count group_id="O5" value="8156"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="2578"/>
+                    <measurement group_id="O2" value="2722"/>
+                    <measurement group_id="O3" value="2865"/>
+                    <measurement group_id="O4" value="2804"/>
+                    <measurement group_id="O5" value="2784"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>Unable to Obtain</title>
+              <analyzed_list>
+                <analyzed>
+                  <units>Participants</units>
+                  <scope>Class</scope>
+                  <count_list>
+                    <count group_id="O1" value="28"/>
+                    <count group_id="O2" value="27"/>
+                    <count group_id="O3" value="27"/>
+                    <count group_id="O4" value="21"/>
+                    <count group_id="O5" value="22"/>
+                  </count_list>
+                </analyzed>
+              </analyzed_list>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="14"/>
+                    <measurement group_id="O2" value="9"/>
+                    <measurement group_id="O3" value="5"/>
+                    <measurement group_id="O4" value="5"/>
+                    <measurement group_id="O5" value="8"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+    </outcome_list>
+
+    <reported_events>
+      <time_frame>Roughly 1 month (9/9/21 - 10/7/21)</time_frame>
+      <desc>This is a minimal risk study, and has received expedited IRB review in keeping with 45 CFR § 46.110. EHR and claims data will report inputs (i.e., the subject's assigned arm) and outcomes (i.e., flu vaccination, flu diagnosis, flu-like symptoms). We therefore did not monitor the data for AE/SAEs. However, on 10/7/2021, we completed a data pull with an updated death record check, and patients who died during the study as of that data pull are indicated under All-Cause Mortality.</desc>
+      <group_list>
+        <group group_id="E1">
+          <title>No-Contact Control</title>
+          <description>Subjects in the no-contact control arm will receive no additional pro-vaccination intervention beyond the health system's normal efforts. Although some patients are currently targeted for flu vaccination encouragement due to a conventional non-ML assessment that they are at high risk for complications, these patients are not told that they are at high risk or that they have been targeted.</description>
+        </group>
+        <group group_id="E2">
+          <title>Reminder Control</title>
+          <description>Subjects in the reminder control arm will receive messages reminding them to get the flu shot without being advised of their risk status.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message</description>
+        </group>
+        <group group_id="E3">
+          <title>High Risk Only</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications, without specifying how or why the health system believes this to be the case.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="E4">
+          <title>High Risk With Explanation Based on Medical Records</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via review of their medical records and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+        <group group_id="E5">
+          <title>High Risk With Explanation Based on Algorithm</title>
+          <description>Subjects in this treatment arm will receive messages telling them they have been identified to be at high risk for flu complications via analysis of their medical records by a computer algorithm and will be provided a human-understandable short list of the top factors from their medical record that explain their risk.&#xD;
+Reminder: Mailed letter, short message service (SMS) text, and/or patient portal message&#xD;
+Risk reduction: Mailed letter, SMS, and/or patient portal message&#xD;
+Medical records-based recommendation: Mailed letter, SMS, and/or patient portal message&#xD;
+Algorithm-based recommendation: Mailed letter, SMS, and/or patient portal message</description>
+        </group>
+      </group_list>
+      <serious_events>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, all-cause mortality</sub_title>
+                <counts group_id="E1" subjects_affected="25" subjects_at_risk="9017"/>
+                <counts group_id="E2" subjects_affected="22" subjects_at_risk="9013"/>
+                <counts group_id="E3" subjects_affected="24" subjects_at_risk="9011"/>
+                <counts group_id="E4" subjects_affected="19" subjects_at_risk="9003"/>
+                <counts group_id="E5" subjects_affected="17" subjects_at_risk="9017"/>
+              </event>
+              <event>
+                <sub_title>Total, serious adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E2" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E3" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E4" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E5" subjects_affected="0" subjects_at_risk="0"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </serious_events>
+      <other_events>
+        <frequency_threshold>0</frequency_threshold>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, other adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E2" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E3" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E4" subjects_affected="0" subjects_at_risk="0"/>
+                <counts group_id="E5" subjects_affected="0" subjects_at_risk="0"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </other_events>
+    </reported_events>
+
+    <certain_agreements>
+      <pi_employee>Principal Investigators are NOT employed by the organization sponsoring the study.</pi_employee>
+      <restrictive_agreement>There is NOT an agreement between Principal Investigators and the Sponsor (or its agents) that restricts the PI's rights to discuss or publish trial results after the trial is completed. </restrictive_agreement>
+    </certain_agreements>
+    <point_of_contact>
+      <name_or_title>Gail Rosenbaum</name_or_title>
+      <organization>Geisinger</organization>
+      <phone>800-275-6401</phone>
+      <email>grosenbaum@geisinger.edu</email>
+    </point_of_contact>
+  </clinical_results>
+</clinical_study>
+

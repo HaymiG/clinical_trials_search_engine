@@ -1,0 +1,379 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05000021</url>
+  </required_header>
+  <id_info>
+    <org_study_id>2021-12789</org_study_id>
+    <nct_id>NCT05000021</nct_id>
+  </id_info>
+  <brief_title>Reducing Diabetes Distress Using Cognitive Behavioral Therapy in Young Adults With Type 1 Diabetes</brief_title>
+  <acronym>ReDUCe</acronym>
+  <official_title>Reducing Diabetes Distress Using Cognitive Behavioral Therapy in Young Adults With Type 1 Diabetes</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Albert Einstein College of Medicine</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Juvenile Diabetes Research Foundation</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>DexCom, Inc.</agency>
+      <agency_class>Industry</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Albert Einstein College of Medicine</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This project proposes to use telemedicine-delivered cognitive-behavioral therapy (CBT)&#xD;
+      enhanced with continuous glucose monitor (CGM) review to target diabetes distress in young&#xD;
+      adults with type 1 diabetes. The efficacy of CBT for diabetes distress (CBT-DD) will be&#xD;
+      tested in comparison to commercial FDA-approved CGM only in a randomized controlled clinical&#xD;
+      trial. The investigators central hypothesis is that the addition of a CBT intervention that&#xD;
+      targets diabetes distress and self-management directly will yield clinically significant&#xD;
+      improvements in both diabetes distress and glycemic control relative to CGM alone. The&#xD;
+      investigators propose to recruit 150 young adults (age 18-35) with type 1 diabetes from a&#xD;
+      national population for an entirely virtual 6-month study over four years, with targeted&#xD;
+      recruitment of racial/ethnic minorities. In addition to standard measurement of HbA1c for&#xD;
+      glycemic control and validated patient-reported outcome (PRO) surveys, the investigators plan&#xD;
+      to innovatively integrate momentary psychological and behavioral data via smartphone-based&#xD;
+      ecological momentary assessment with CGM data to assess day-to-day changes in diabetes&#xD;
+      distress, affect, self-management, and glycemia over the course of the trial.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      The investigators propose a randomized controlled trial (RCT) of CBT-DD, enhanced by CGM&#xD;
+      feedback. The study period will last for 6 months, with the first 3 months on CGM and&#xD;
+      consisting of a 2-week run-in period prior to randomization, in which EMA (ecological&#xD;
+      momentary assessment) data will be collected daily, followed by an 8-week CBT intervention&#xD;
+      period in which EMA data will be collected weekly surrounding CBT sessions, with a subsequent&#xD;
+      2-week period post-intervention in which EMA data will again be collected daily. Both&#xD;
+      intervention and control groups will be doing the same EMA and CGM procedures to enable&#xD;
+      matching data for comparison. Follow-up virtual study data collection will occur at 3, 6, 9,&#xD;
+      and 12 months to assess the primary outcome of HbA1c and durability of intervention effect on&#xD;
+      diabetes distress and HbA1c. Participants in both arms will be provided a sufficient supply&#xD;
+      of CGM sensors to track their blood glucose daily, throughout the first 6 months of the&#xD;
+      study. If participants already have personal CGM, they will replace with study-supplied CGM.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">June 27, 2022</start_date>
+  <completion_date type="Anticipated">March 31, 2025</completion_date>
+  <primary_completion_date type="Anticipated">March 31, 2025</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Health Services Research</primary_purpose>
+    <masking>Single (Outcomes Assessor)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Diabetes Distress Levels</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>The Problem Areas in Diabetes (PAID) scale will be administered</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Hemoglobin A1c</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>Hemoglobin A1c (HbA1c) values will be calculated from mailed kits for home collection and analysis by a central laboratory.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Time in Range (TIR) calculated from Continuous Glucose Monitoring (CGM)</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>Percent of time with glucose values between 70-180 mg/dl will be calculated from CGM wear in the 3 months after randomization.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Time Below Range (TBR) calculated from Continuous Glucose Monitoring (CGM)</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>Percent of time with glucose values below 70 mg/dl will be calculated from CGM wear in the 3 months after randomization.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Time Above Range (TAR) calculated from Continuous Glucose Monitoring (CGM)</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>Percent of time with glucose values above 180 mg/dl will be calculated from CGM wear in the 3 months after randomization.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Coefficient of Variation (CV) calculated from Continuous Glucose Monitoring (CGM)</measure>
+    <time_frame>3 month mark (post-intervention)</time_frame>
+    <description>The CV is the standard deviation of glucose changes divided by the mean glucose value</description>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>Diabetes Distress Levels</measure>
+    <time_frame>6 month mark</time_frame>
+    <description>The Problem Areas in Diabetes (PAID) scale will be administered</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Diabetes Distress Levels</measure>
+    <time_frame>9 month mark</time_frame>
+    <description>The Problem Areas in Diabetes (PAID) scale will be administered</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Diabetes Distress Levels</measure>
+    <time_frame>12 month mark</time_frame>
+    <description>The Problem Areas in Diabetes (PAID) scale will be administered</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Hemoglobin A1c</measure>
+    <time_frame>6 month month mark</time_frame>
+    <description>Hemoglobin A1c (HbA1c) values will be calculated from mailed kits for home collection and analysis by a central laboratory.</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Hemoglobin A1c</measure>
+    <time_frame>9 month month mark</time_frame>
+    <description>Hemoglobin A1c (HbA1c) values will be calculated from mailed kits for home collection and analysis by a central laboratory.</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Hemoglobin A1c</measure>
+    <time_frame>12 month month mark</time_frame>
+    <description>Hemoglobin A1c (HbA1c) values will be calculated from mailed kits for home collection and analysis by a central laboratory.</description>
+  </other_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">150</enrollment>
+  <condition>Type 1 Diabetes</condition>
+  <arm_group>
+    <arm_group_label>Cognitive Behavioral Therapy for Diabetes Distress (CBT-DD) with Continuous Glucose Monitoring</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants randomized to this arm will receive Cognitive Behavioral Therapy for Diabetes Distress (CBT-DD), enhanced by review of Continuous Glucose Monitoring (CGM) data. Participants will wear study-supplied CGM for the first 6 months of their participation in the trial.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Continuous Glucose Monitoring (CGM) Only</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Participants randomized to receive Continuous Glucose Monitoring (CGM) will continue to receive their usual care and will also wear CGM throughout the first 6 months of their participation in the trial.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Cognitive Behavioral Therapy for Diabetes Distress (CBT-DD) with Continuous Glucose Monitoring</intervention_name>
+    <description>CBT-DD consists of approximately 10 individual sessions of CBT delivered virtually by trained protocol therapists, conducted over the course of approximately 12 weeks. The CBT-DD consists of 5 core modules targeting negative emotionality and aversive reactions to emotional experiences. These modules are preceded by an introductory session that reviews the patient's presenting symptoms and provides a therapeutic rationale, as well as a module on motivational enhancement. The final module consists of relapse prevention. CBT-DD sessions will integrate a review of Continuous Glucose Monitoring (CGM) data and feedback will be provided by the therapist.</description>
+    <arm_group_label>Cognitive Behavioral Therapy for Diabetes Distress (CBT-DD) with Continuous Glucose Monitoring</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Continuous Glucose Monitoring (CGM)</intervention_name>
+    <description>Use of commercially available, FDA-approved continuous glucose monitoring (CGM) for 6 months post-randomization. Usual diabetes care will continue and participants can initiate a CGM review from their healthcare providers, as desired. In addition, a nurse practitioner with expertise in CGM will train each participant via video recordings in the proper placement of the device, and technical issues, and provide basic teaching at the beginning of the trial on interpretation of CGM data and self-titration of insulin/self-management. Written materials and online resources for recognizing and managing diabetes distress, along with self-management information and treatment options to discuss with providers will also be provided.</description>
+    <arm_group_label>Cognitive Behavioral Therapy for Diabetes Distress (CBT-DD) with Continuous Glucose Monitoring</arm_group_label>
+    <arm_group_label>Continuous Glucose Monitoring (CGM) Only</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  T1D (Type 1 Diabetes) duration ≥6 months&#xD;
+&#xD;
+          -  18-35 years old&#xD;
+&#xD;
+          -  HbA1c ≥7.5-14%&#xD;
+&#xD;
+          -  English- or Spanish-speaking&#xD;
+&#xD;
+          -  Diabetes Distress&#xD;
+&#xD;
+          -  Stable insulin treatment regimen (insulin prescription, use of pump, etc.) for at&#xD;
+             least 3 months prior to study enrollment.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Comorbid psychiatric condition, including depression, anxiety, or suicidality, which&#xD;
+             may be independently associated with the main outcomes of diabetes distress or&#xD;
+             glycemic control. Comorbid psychiatric conditions listed above are being excluded&#xD;
+             because CBT-DD currently centers on mitigating specifically diabetes distress to&#xD;
+             improve glycemic outcomes.&#xD;
+&#xD;
+          -  In treatment for a psychological condition within the last 6 months&#xD;
+&#xD;
+          -  On a non-stable dose of a psychiatric medication over the past 2 months&#xD;
+&#xD;
+          -  Developmental or sensory disability interfering with participation&#xD;
+&#xD;
+          -  Current pregnancy, as self-management and glycemic goals differ&#xD;
+&#xD;
+          -  Participations in another behavioral intervention study&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>30 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Shivani Agarwal, MD, MPH</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Albert Einstein College of Medicine</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Jeffrey Gonzalez, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Yeshiva University</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Shivani Agarwal, MD, MPH</last_name>
+    <phone>844-556-6683</phone>
+    <phone_ext>32</phone_ext>
+    <email>Shivani.agarwal@einsteinmed.org</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Jeffrey Gonzalez, PhD</last_name>
+    <phone>646-592-4376</phone>
+    <email>jeffrey.gonzalez@yu.edu</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Albert Einstein College of Medicine</name>
+      <address>
+        <city>Bronx</city>
+        <state>New York</state>
+        <zip>10461</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Shivani Agarwal, MD, MPH</last_name>
+      <phone>844-556-6683</phone>
+      <phone_ext>32</phone_ext>
+      <email>shivani.agarwal@einsteinmed.org</email>
+    </contact>
+    <investigator>
+      <last_name>Shivani Agarwal, MD, MPH</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location>
+    <facility>
+      <name>Yeshiva University</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10033</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Jeffrey Gonzalez, PhD</last_name>
+      <phone>646-592-4376</phone>
+      <email>jeffrey.gonzalez@yu.edu</email>
+    </contact>
+    <investigator>
+      <last_name>Jeffrey Gonzalez, PhD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <reference>
+    <citation>Young-Hyman D, de Groot M, Hill-Briggs F, Gonzalez JS, Hood K, Peyrot M. Psychosocial Care for People With Diabetes: A Position Statement of the American Diabetes Association. Diabetes Care. 2016 Dec;39(12):2126-2140. doi: 10.2337/dc16-2053. No abstract available. Erratum In: Diabetes Care. 2017 Feb;40(2):287. Diabetes Care. 2017 May;40(5):726.</citation>
+    <PMID>27879358</PMID>
+  </reference>
+  <reference>
+    <citation>Arnett JJ. Emerging adulthood. A theory of development from the late teens through the twenties. Am Psychol. 2000 May;55(5):469-80.</citation>
+    <PMID>10842426</PMID>
+  </reference>
+  <reference>
+    <citation>Peters A, Laffel L; American Diabetes Association Transitions Working Group. Diabetes care for emerging adults: recommendations for transition from pediatric to adult diabetes care systems: a position statement of the American Diabetes Association, with representation by the American College of Osteopathic Family Physicians, the American Academy of Pediatrics, the American Association of Clinical Endocrinologists, the American Osteopathic Association, the Centers for Disease Control and Prevention, Children with Diabetes, The Endocrine Society, the International Society for Pediatric and Adolescent Diabetes, Juvenile Diabetes Research Foundation International, the National Diabetes Education Program, and the Pediatric Endocrine Society (formerly Lawson Wilkins Pediatric Endocrine Society). Diabetes Care. 2011 Nov;34(11):2477-85. doi: 10.2337/dc11-1723. No abstract available. Erratum In: Diabetes Care. 2012 Jan;35(1):191.</citation>
+    <PMID>22025785</PMID>
+  </reference>
+  <reference>
+    <citation>Foster NC, Beck RW, Miller KM, Clements MA, Rickels MR, DiMeglio LA, Maahs DM, Tamborlane WV, Bergenstal R, Smith E, Olson BA, Garg SK. State of Type 1 Diabetes Management and Outcomes from the T1D Exchange in 2016-2018. Diabetes Technol Ther. 2019 Feb;21(2):66-72. doi: 10.1089/dia.2018.0384. Epub 2019 Jan 18. Erratum In: Diabetes Technol Ther. 2019 Apr;21(4):230.</citation>
+    <PMID>30657336</PMID>
+  </reference>
+  <reference>
+    <citation>Miller KM, Foster NC, Beck RW, Bergenstal RM, DuBose SN, DiMeglio LA, Maahs DM, Tamborlane WV; T1D Exchange Clinic Network. Current state of type 1 diabetes treatment in the U.S.: updated data from the T1D Exchange clinic registry. Diabetes Care. 2015 Jun;38(6):971-8. doi: 10.2337/dc15-0078.</citation>
+    <PMID>25998289</PMID>
+  </reference>
+  <reference>
+    <citation>Livingstone SJ, Levin D, Looker HC, Lindsay RS, Wild SH, Joss N, Leese G, Leslie P, McCrimmon RJ, Metcalfe W, McKnight JA, Morris AD, Pearson DW, Petrie JR, Philip S, Sattar NA, Traynor JP, Colhoun HM; Scottish Diabetes Research Network epidemiology group; Scottish Renal Registry. Estimated life expectancy in a Scottish cohort with type 1 diabetes, 2008-2010. JAMA. 2015 Jan 6;313(1):37-44. doi: 10.1001/jama.2014.16425.</citation>
+    <PMID>25562264</PMID>
+  </reference>
+  <reference>
+    <citation>Rhodes ET, Prosser LA, Hoerger TJ, Lieu T, Ludwig DS, Laffel LM. Estimated morbidity and mortality in adolescents and young adults diagnosed with Type 2 diabetes mellitus. Diabet Med. 2012 Apr;29(4):453-63. doi: 10.1111/j.1464-5491.2011.03542.x.</citation>
+    <PMID>22150528</PMID>
+  </reference>
+  <reference>
+    <citation>Dabelea D, Stafford JM, Mayer-Davis EJ, D'Agostino R Jr, Dolan L, Imperatore G, Linder B, Lawrence JM, Marcovina SM, Mottl AK, Black MH, Pop-Busui R, Saydah S, Hamman RF, Pihoker C; SEARCH for Diabetes in Youth Research Group. Association of Type 1 Diabetes vs Type 2 Diabetes Diagnosed During Childhood and Adolescence With Complications During Teenage Years and Young Adulthood. JAMA. 2017 Feb 28;317(8):825-835. doi: 10.1001/jama.2017.0686.</citation>
+    <PMID>28245334</PMID>
+  </reference>
+  <reference>
+    <citation>Bryden KS, Peveler RC, Stein A, Neil A, Mayou RA, Dunger DB. Clinical and psychological course of diabetes from adolescence to young adulthood: a longitudinal cohort study. Diabetes Care. 2001 Sep;24(9):1536-40. doi: 10.2337/diacare.24.9.1536.</citation>
+    <PMID>11522695</PMID>
+  </reference>
+  <reference>
+    <citation>Bryden KS, Dunger DB, Mayou RA, Peveler RC, Neil HA. Poor prognosis of young adults with type 1 diabetes: a longitudinal study. Diabetes Care. 2003 Apr;26(4):1052-7. doi: 10.2337/diacare.26.4.1052.</citation>
+    <PMID>12663572</PMID>
+  </reference>
+  <reference>
+    <citation>Johnson B, Elliott J, Scott A, Heller S, Eiser C. Medical and psychological outcomes for young adults with Type 1 diabetes: no improvement despite recent advances in diabetes care. Diabet Med. 2014 Feb;31(2):227-31. doi: 10.1111/dme.12305. Epub 2013 Sep 19.</citation>
+    <PMID>23952498</PMID>
+  </reference>
+  <reference>
+    <citation>Rodwell L, Romaniuk H, Nilsen W, Carlin JB, Lee KJ, Patton GC. Adolescent mental health and behavioural predictors of being NEET: a prospective study of young adults not in employment, education, or training. Psychol Med. 2018 Apr;48(5):861-871. doi: 10.1017/S0033291717002434. Epub 2017 Sep 6.</citation>
+    <PMID>28874224</PMID>
+  </reference>
+  <reference>
+    <citation>2014 Diabetes Health Care Cost Institute Utilization Report. Health Care Cost Institute. Published 2014. Accessed October 3, 2021. https://healthcostinstitute.org/images/easyblog_ articles/276/HCCI-2017-Health-Care-Cost-and-Utilization-Report-02.12.19.pdf</citation>
+  </reference>
+  <reference>
+    <citation>Sequeira PA, Pyatak EA, Weigensberg MJ, Vigen CP, Wood JR, Ruelas V, Montoya L, Cohen M, Speer H, Clark S, Peters AL. Let's Empower and Prepare (LEAP): Evaluation of a Structured Transition Program for Young Adults With Type 1 Diabetes. Diabetes Care. 2015 Aug;38(8):1412-9. doi: 10.2337/dc14-2577. Epub 2015 Apr 23.</citation>
+    <PMID>25906787</PMID>
+  </reference>
+  <reference>
+    <citation>Pyatak EA, Carandang K, Vigen CLP, Blanchard J, Diaz J, Concha-Chavez A, Sequeira PA, Wood JR, Whittemore R, Spruijt-Metz D, Peters AL. Occupational Therapy Intervention Improves Glycemic Control and Quality of Life Among Young Adults With Diabetes: the Resilient, Empowered, Active Living with Diabetes (REAL Diabetes) Randomized Controlled Trial. Diabetes Care. 2018 Apr;41(4):696-704. doi: 10.2337/dc17-1634. Epub 2018 Jan 19.</citation>
+    <PMID>29351961</PMID>
+  </reference>
+  <reference>
+    <citation>Bakhach M, Reid MW, Pyatak EA, Berget C, Cain C, Thomas JF, Klingensmith GJ, Raymond JK. Home Telemedicine (CoYoT1 Clinic): A Novel Approach to Improve Psychosocial Outcomes in Young Adults With Diabetes. Diabetes Educ. 2019 Aug;45(4):420-430. doi: 10.1177/0145721719858080. Epub 2019 Jun 27.</citation>
+    <PMID>31244396</PMID>
+  </reference>
+  <reference>
+    <citation>Polonsky WH, Anderson BJ, Lohrer PA, Welch G, Jacobson AM, Aponte JE, Schwartz CE. Assessment of diabetes-related distress. Diabetes Care. 1995 Jun;18(6):754-60. doi: 10.2337/diacare.18.6.754.</citation>
+    <PMID>7555499</PMID>
+  </reference>
+  <verification_date>April 2023</verification_date>
+  <study_first_submitted>July 26, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 10, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2021</study_first_posted>
+  <last_update_submitted>April 5, 2023</last_update_submitted>
+  <last_update_submitted_qc>April 5, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">April 7, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>diabetes</keyword>
+  <keyword>diabetes distress</keyword>
+  <keyword>young adult</keyword>
+  <keyword>cognitive behavioral therapy</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Diabetes Mellitus</mesh_term>
+    <mesh_term>Diabetes Mellitus, Type 1</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Informed Consent Form</document_type>
+      <document_has_protocol>No</document_has_protocol>
+      <document_has_icf>Yes</document_has_icf>
+      <document_has_sap>No</document_has_sap>
+      <document_date>March 25, 2022</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/21/NCT05000021/ICF_000.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

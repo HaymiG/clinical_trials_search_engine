@@ -1,0 +1,239 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05001217</url>
+  </required_header>
+  <id_info>
+    <org_study_id>HKBU</org_study_id>
+    <nct_id>NCT05001217</nct_id>
+  </id_info>
+  <brief_title>Chinese Herbal Medicine Treatment as Adjunct Therapy for Parkinson's Disease</brief_title>
+  <acronym>HERB-PARK</acronym>
+  <official_title>Chinese Herbal Medicine Treatment Based on Subgroup Differentiation as Adjunct Therapy for Parkinson's Disease: a Pilot add-on, Randomised, Controlled, Pragmatic Clinical Trial</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Hong Kong Baptist University</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Chinese University of Hong Kong</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Hong Kong Baptist University</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Background: Parkinson's disease (PD) is a prevalent and debilitating condition. Conventional&#xD;
+      medications cannot control all symptoms and may inflict adverse effects. A survey reported&#xD;
+      that Chinese herbal medicine (CHM) is frequently sought. Existing CHM trials were&#xD;
+      contradictory and often of poor quality due to a lack of methodological rigor. A national&#xD;
+      clinical guideline was drafted in China with diagnostic criteria and treatment strategy of&#xD;
+      Chinese medicine (CM) patterns subgroups of PD. The suggested CHM was found to exhibit a&#xD;
+      neuroprotective effect in in vitro and in vivo studies. This trial aims to preliminarily&#xD;
+      assess the effect of CHM prescribed based on pattern differentiation on PD symptoms and&#xD;
+      patients' quality of life, and evaluate the feasibility of the trial design for a future&#xD;
+      large-scale trial.&#xD;
+&#xD;
+      Methods: This trial will be a pilot assessor- and data analyst blind, add-on, randomised,&#xD;
+      controlled, pragmatic clinical trial. 160 PD patients will be recruited and randomised into&#xD;
+      treatment or control groups in a 1:1 ratio. The trial will be conducted over 32 weeks. PD&#xD;
+      patients in the treatment group will be stratified into subgroups based on CM pattern and&#xD;
+      receive CHM accordingly in addition to conventional medication (ConM). The control group will&#xD;
+      receive ConM only. The primary outcome will be part II of the Movement Disorder Society&#xD;
+      Sponsored Revision of Unified Parkinson's Disease Rating Scale (MDS-UPDRS). Secondary&#xD;
+      outcomes will include part and total scores of MDS-UPDRS, domain and total scores of&#xD;
+      Non-motor symptom scale (NMSS). Adverse events will be monitored by monthly follow-ups and&#xD;
+      questionnaires. Mixed models will be used to analyse data by Jamovi and R.&#xD;
+&#xD;
+      Expected outcomes: The success of our trial will show that the pragmatic design with subgroup&#xD;
+      differentiation is feasible and can produce reliable results. It will also provide&#xD;
+      preliminary data of the effect of CHM on improving clinical outcomes and quality of PD&#xD;
+      patients. Data collected will be used to optimize the study design of the future large-scale&#xD;
+      clinical study.&#xD;
+&#xD;
+      Ethical clearance: Ethical clearance of this study was given by the Research Ethics Committee&#xD;
+      of Hong Kong Baptist University (REC/20-21/0206).&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">January 1, 2022</start_date>
+  <completion_date type="Anticipated">January 31, 2024</completion_date>
+  <primary_completion_date type="Anticipated">December 31, 2023</primary_completion_date>
+  <phase>Phase 2/Phase 3</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>Single (Outcomes Assessor)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>the Movement Disorder Society Sponsored Revision of Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part II</measure>
+    <time_frame>from baseline to week 32</time_frame>
+    <description>Assesses the self-reported motor experience of the daily living of Parkinson's patients Scale (Higher the score, the more severe the condition or symptom): 0: Normal, 1: Slight, 2: Mild, 3: Moderate, 4: Severe</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Part I, III and IV as well as the total score of MDS-UPDRS</measure>
+    <time_frame>from baseline to week 32</time_frame>
+    <description>Comprehensively assesses motor, non motor, and motor complications of Parkinson's patients Scale (Higher the score, the more severe the condition or symptom): Scale: 0: Normal, 1: Slight, 2: Mild, 3: Moderate, 4: Severe</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Non-motor symptom scale</measure>
+    <time_frame>from baseline to week 32</time_frame>
+    <description>Assesses in details the severity of non motor symptoms of Parkinson's Scale (Higher the score, the more severe the condition or symptom): Severity: 0 = None, 1= Mild (symptoms present but causes little distress or disturbance to patient), 2 = Moderate (some distress or disturbance to patient), 3 = Severe (major source of distress or disturbance to patient); Frequency: 1 = Rarely (&lt;1/wk), 2 = Often (1/wk), 3 = Frequent (several times per week), 4 = Very Frequent (daily or all the time)</description>
+  </secondary_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">160</enrollment>
+  <condition>Parkinson Disease</condition>
+  <arm_group>
+    <arm_group_label>Chinese herbal medicine treatment plus conventional medication</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive integrated medicine treatment combining Chinese herbal treatment, given in the form of granules, and conventional medication for 32 weeks. Patients will be differentiated into 4 subgroups based on their Chinese medicine pattern, and receive herbal treatment accordingly. An existing clinical pathway will guide the diagnosis and treatment of the Chinese medicine patterns. The four pattern subgroups are as follows:&#xD;
+1) the &quot;Phlegm-heat stirring Wind&quot; subgroup; 2) the &quot;Spleen-and Kidney-Yang&quot; subgroup; 3) the &quot;Internal Stirring of Yang and Wind&quot; subgroup; and 4) the &quot;Qi deficiency and stasis of Blood&quot; subgroup&#xD;
+To resemble actual clinical practice, minor adjustment of herbal treatment will be possible and also adhere to the mentioned clinical guideline. The dosage of each herbal drug will follow the instructions of China Pharmacopeia.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Conventional medication</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Conventional medication for Parkinson's disease include levodopa, dopamine agonist, Monoamine oxidase-B inhibitors, Catechol-O-methyltransferase inhibitors, etc.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Conventional medication</intervention_name>
+    <description>Levodopa, dopamine agonist, Monoamine oxidase-B inhibitors, Catechol-O-methyltransferase inhibitors, etc.</description>
+    <arm_group_label>Chinese herbal medicine treatment plus conventional medication</arm_group_label>
+    <arm_group_label>Conventional medication</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Chinese herbal medicine treatment</intervention_name>
+    <description>Huanglian Wendan Decoction&#xD;
+Jin Gui Shen Qi Pill&#xD;
+Liu Wei Di Huang Pill plus Tian Ma Gou Teng Decoction&#xD;
+Bu Yang Huan Wu Decoction</description>
+    <arm_group_label>Chinese herbal medicine treatment plus conventional medication</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          1. diagnosed with PD according to United Kingdom Parkinson's Disease Society Brain Bank&#xD;
+             (UKPDBB) diagnostic criteria&#xD;
+&#xD;
+          2. aged 18 to 80 years old&#xD;
+&#xD;
+          3. under stable ConM treatment with no alteration of dosage in the past 30 days&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          1. secondary PD or atypical parkinsonian disorder&#xD;
+&#xD;
+          2. used antidepressants in the previous month&#xD;
+&#xD;
+          3. with concurrent psychiatric, mood, or other neurological disorders&#xD;
+&#xD;
+          4. suicidal (with suicidal thoughts in the past year)&#xD;
+&#xD;
+          5. with concurrent severe disorders, such as cancer and myocardial infarction&#xD;
+&#xD;
+          6. participation in another Chinese herbal medicine clinical study&#xD;
+&#xD;
+          7. pregnant or breast-feeding&#xD;
+&#xD;
+          8. Hoehn and Yahr (H&amp;Y) stage 4 or above&#xD;
+&#xD;
+          9. liver and renal function derangement&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>80 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Min C Li, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>School of Chinese medicine, Hong Kong Baptist University</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Min Li, PhD</last_name>
+    <phone>3411 2919</phone>
+    <email>limin@hkbu.edu.hk</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Sam CS Yuen</last_name>
+    <phone>6036 5021</phone>
+    <email>19481969@life.hkbu.edu.hk</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Department of Medicine, Queen Elizabeth Hospital</name>
+      <address>
+        <city>Hong Kong</city>
+        <country>Hong Kong</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Nelson YF Cheung, Dr</last_name>
+      <email>cyfz02@ha.org.hk</email>
+    </contact>
+    <contact_backup>
+      <last_name>Kaman Pung</last_name>
+    </contact_backup>
+  </location>
+  <location>
+    <facility>
+      <name>Hong Kong Parkinson's Disease Association</name>
+      <address>
+        <city>Hong Kong</city>
+        <country>Hong Kong</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Carey Chan</last_name>
+      <email>hkpda2009@yahoo.com.hk</email>
+    </contact>
+  </location>
+  <location_countries>
+    <country>Hong Kong</country>
+  </location_countries>
+  <verification_date>January 2023</verification_date>
+  <study_first_submitted>July 7, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 10, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2021</study_first_posted>
+  <last_update_submitted>January 4, 2023</last_update_submitted>
+  <last_update_submitted_qc>January 4, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">January 6, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Chinese medicine</keyword>
+  <keyword>Pragmatic trial</keyword>
+  <keyword>MDS-UPDRS</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>all IPD that underlie results in a publication, including demographics and characteristics, outcome assessment data, etc</ipd_description>
+    <ipd_info_type>Study Protocol</ipd_info_type>
+    <ipd_info_type>Statistical Analysis Plan (SAP)</ipd_info_type>
+    <ipd_info_type>Informed Consent Form (ICF)</ipd_info_type>
+    <ipd_time_frame>from baseline to week 32</ipd_time_frame>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

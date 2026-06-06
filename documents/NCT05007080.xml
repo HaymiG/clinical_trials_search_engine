@@ -1,0 +1,518 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on May 09, 2023</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT05007080</url>
+  </required_header>
+  <id_info>
+    <org_study_id>CR108966</org_study_id>
+    <secondary_id>2020-005720-11</secondary_id>
+    <secondary_id>VAC31518COV3006</secondary_id>
+    <nct_id>NCT05007080</nct_id>
+  </id_info>
+  <brief_title>A Study to Evaluate Different Dose Levels of Ad26.COV2.S in Healthy Adolescents From 12 to 17 Years Inclusive</brief_title>
+  <acronym>HORIZON 2</acronym>
+  <official_title>A Randomized, Observer-blind, Phase 2 Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of Different Dose Levels of Ad26.COV2.S Administered as a One- or Two-dose Regimen in Healthy Adolescents From 12 to 17 Years Inclusive</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Janssen Vaccines &amp; Prevention B.V.</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Janssen Vaccines &amp; Prevention B.V.</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The primary purpose of this study is to assess the safety, reactogenicity, and humoral immune&#xD;
+      response of Ad26.COV2.S administered intramuscularly (IM) as a 1-dose schedule or as a 2-dose&#xD;
+      schedule (56-day interval) in adolescents.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Available safety, immunogenicity and efficacy data from the Ad26.COV2.S vaccine development&#xD;
+      program supports initiating evaluation of Ad26.COV2.S in the pediatric population.&#xD;
+      Ad26.COV2.S will be evaluated in the pediatric population through a dose-confirmation&#xD;
+      approach. Ad26.COV2.S (also known as Ad26COVS1, VAC31518, JNJ-78436735) is a monovalent&#xD;
+      vaccine composed of a recombinant, replication-incompetent human adenovirus type 26 (Ad26)&#xD;
+      vector, constructed to encode the severe acute respiratory syndrome coronavirus(-2)&#xD;
+      (SARS-CoV-2) spike (S) protein, stabilized in its prefusion conformation. The study duration&#xD;
+      from screening until the last follow-up visit will be, excluding the 28-day screening phase,&#xD;
+      8 months (Groups 4-6) to 12 months (Groups 1-3), consisting of 12-month study duration&#xD;
+      comprising a study period (6-months) including vaccination with a 1 active dose and a placebo&#xD;
+      vaccination (56-day interval), followed by a booster vaccination at 6 months and follow-up&#xD;
+      (safety and immunogenicity) until at least 6 months after booster vaccination (Groups 1-3)&#xD;
+      and 8 month study duration comprising 2 active doses (56-day interval) and follow-up (safety&#xD;
+      and immunogenicity) until at least 6 months after second vaccination (Groups 4-6).&#xD;
+      Assessments like immunogenicity (such as humoral and cellular immune responses), safety and&#xD;
+      reactogenicity (such as adverse events [AEs] monitoring) will be performed in this study.&#xD;
+      Other safety assessments include vital signs measurements (heart rate, supine systolic and&#xD;
+      diastolic blood pressure, respiratory rate, and body temperature) and physical examinations.&#xD;
+      The overall study duration from enrolment of the first participant until study completion is&#xD;
+      expected to be up to 1 year 11 months.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Active, not recruiting</overall_status>
+  <start_date type="Actual">September 27, 2021</start_date>
+  <completion_date type="Anticipated">August 15, 2023</completion_date>
+  <primary_completion_date type="Actual">October 18, 2022</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>Yes</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Prevention</primary_purpose>
+    <masking>Double (Participant, Investigator)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Solicited Local Adverse Events (AEs) 7 Days Post-dose 1</measure>
+    <time_frame>7 days post-dose 1 (Day 8)</time_frame>
+    <description>An AE is any untoward medical occurrence in a participant participating in a clinical study that does not necessarily have a causal relationship with the pharmaceutical/biological agent under study. Solicited local AEs are pre-defined local (at the injection site) AEs for which participants are specifically asked and which are noted by participants in their reactogenicity diary for 7 days post each vaccination. Solicited local AEs are: injection site pain/tenderness, erythema, swelling at the vaccination site.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Solicited Local Adverse Events (AEs) 7 Days Post-dose 2</measure>
+    <time_frame>7 days post-dose 2 (Day 64)</time_frame>
+    <description>An AE is any untoward medical occurrence in a participant participating in a clinical study that does not necessarily have a causal relationship with the pharmaceutical/biological agent under study. Solicited local AEs are pre-defined local (at the injection site) AEs for which participants are specifically asked and which are noted by participants in their reactogenicity diary for 7 days post each vaccination. Solicited local AEs are: injection site pain/tenderness, erythema, swelling at the vaccination site.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Solicited Systemic AEs 7 Days Post-dose 1</measure>
+    <time_frame>7 days post-dose 1 (Day 8)</time_frame>
+    <description>Participants will be instructed on how to note signs and symptoms in the diary on a daily basis for 7 days post-vaccination (day of vaccination and the subsequent 7 days) for the following solicited systemic AEs: fatigue, headache, nausea, and myalgia.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Solicited Systemic AEs 7 Days Post-dose 2</measure>
+    <time_frame>7 days post-dose 2 (Day 64)</time_frame>
+    <description>Participants will be instructed on how to note signs and symptoms in the diary on a daily basis for 7 days post-vaccination (Day of vaccination and the subsequent 7 days) for following solicited systemic AEs: fatigue, headache, nausea, and myalgia.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Unsolicited AEs 28 Days Post-dose 1</measure>
+    <time_frame>28 days post-dose 1 (Day 29)</time_frame>
+    <description>Unsolicited AEs are all AEs for which the participant is not specifically questioned in the participant's reactogenicity diary.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Unsolicited AEs 28 Days Post-dose 2</measure>
+    <time_frame>28 days post-dose 2 (Day 85)</time_frame>
+    <description>Unsolicited AEs are all AEs for which the participant is not specifically questioned in the participant's reactogenicity diary.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with Medically-attended Adverse Events (MAAEs)</measure>
+    <time_frame>From the first vaccination until 6 months post-dose 1 (Up to Day 184)</time_frame>
+    <description>MAAEs are defined as AEs with medically-attended visits including hospital, emergency room, urgent care clinic, or other visits to or from medical personnel for any reason. Routine study visits will not be considered medically-attended visits. New onset of chronic diseases will be collected as part of the MAAEs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Number of Participants with MAAEs</measure>
+    <time_frame>From the first vaccination until 6 months post-dose 2 (Up to Day 240)</time_frame>
+    <description>MAAEs are defined as AEs with medically-attended visits including hospital, emergency room, urgent care clinic, or other visits to or from medical personnel for any reason. Routine study visits will not be considered medically-attended visits. New onset of chronic diseases will be collected as part of the MAAEs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with MAAEs Leading to Discontinuation</measure>
+    <time_frame>Up to Day 366 (6 months after booster vaccination on Day 184)</time_frame>
+    <description>MAAEs are defined as AEs with medically-attended visits including hospital, emergency room, urgent care clinic, or other visits to or from medical personnel for any reason. Routine study visits will not be considered medically-attended visits. New onset of chronic diseases will be collected as part of the MAAEs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 4, 5 and 6: Number of Participants with MAAEs Leading to Discontinuation</measure>
+    <time_frame>Up to Day 240 (6 months after second vaccination on Day 57)</time_frame>
+    <description>MAAEs are defined as AEs with medically-attended visits including hospital, emergency room, urgent care clinic, or other visits to or from medical personnel for any reason. Routine study visits will not be considered medically-attended visits. New onset of chronic diseases will be collected as part of the MAAEs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with Serious Adverse Events (SAEs)</measure>
+    <time_frame>Up to Day 366 (6 months after booster vaccination on Day 184)</time_frame>
+    <description>SAE is any untoward medical occurrence that at any dose results in any of the following outcomes: death; initial or prolonged inpatient hospitalization; life-threatening experience (immediate risk of dying); persistent or significant disability/incapacity; congenital anomaly/birth defect; suspected transmission of any infectious agent via a medicinal product or medically important.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 4, 5 and 6: Number of Participants with SAEs</measure>
+    <time_frame>Up to Day 240 (6 months after second vaccination on Day 57)</time_frame>
+    <description>SAE is any untoward medical occurrence that at any dose results in any of the following outcomes: death; initial or prolonged inpatient hospitalization; life-threatening experience (immediate risk of dying); persistent or significant disability/incapacity; congenital anomaly/birth defect; suspected transmission of any infectious agent via a medicinal product or medically important.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with Adverse Events of Special Interest (AESI) (Including Multisystem Inflammatory Syndrome in Children [MIS-C])</measure>
+    <time_frame>Up to Day 366 (6 months after booster vaccination on Day 184)</time_frame>
+    <description>Number of participants with AESI (including MIS-C) will be reported. Thrombosis with thrombocytopenia syndrome (TTS) and MIS-C are considered to be AESIs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 4, 5 and 6: Number of Participants with AESI (Including MIS-C)</measure>
+    <time_frame>Up to Day 240 (6 months after second vaccination on Day 57)</time_frame>
+    <description>Number of participants with AESI (including MIS-C) will be reported. Thrombosis with TTS and MIS-C are considered to be AESIs.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by Spike-enzyme-linked Immunosorbent Assay (S-ELISA) or Equivalent Assay 28 Days Post-dose 1</measure>
+    <time_frame>28 days post-dose 1 (Day 29)</time_frame>
+    <description>Serological response to vaccination will be measured by S-ELISA (ELISA Units/mL [EU/mL]) or equivalent assay 28 days post-dose 1.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by S-ELISA or Equivalent Assay 14 Days Post-dose 2</measure>
+    <time_frame>14 days post-dose 2 (Day 71)</time_frame>
+    <description>Serological response to vaccination will be measured by S-ELISA (ELISA Units/mL [EU/mL]) or equivalent assay 14 days post-dose 2.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by Virus Neutralization Assay (VNA) Titers 28 Days Post-dose 1</measure>
+    <time_frame>28 days post-dose 1 (Day 29)</time_frame>
+    <description>Serological response to vaccination will be measured by VNA titers 28 days post-dose 1.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by VNA Titers 14 Days Post-dose 2</measure>
+    <time_frame>14 days post-dose 2 (Day 71)</time_frame>
+    <description>Serological response to vaccination will be measured by VNA titers 14 days post-dose 2.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by Binding Antibody Titers to Severe Acute Respiratory Syndrome Coronavirus(-2) (SARS-CoV-2) or individual SARS-CoV-2 S Proteins as Assessed by ELISA (or Equivalent Assay).</measure>
+    <time_frame>Groups 1-3: Days 1, 29, 57, 71, 184, 198, and 366; Groups 4-6: Days 1, 29, 57, 71 and 240</time_frame>
+    <description>Serological response to vaccination measured by binding antibody titers to SARS-CoV-2 or individual SARS-CoV-2 S proteins as assessed by ELISA (or equivalent assay) will be reported.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2, 3, 4, 5 and 6: Serological Response to Vaccination Measured by Neutralizing Antibody Titers to SARS-CoV-2</measure>
+    <time_frame>Groups 1-3: Days 1, 29, 57, 71, 184, 198 and 366; Groups 4-6: Days 1, 29, 57, 71 and 240</time_frame>
+    <description>Serological response to vaccination measured by neutralizing antibody titers to SARS-CoV-2 (VNA) will be reported.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with Solicited Local AEs for 7 Days Post-booster Vaccination</measure>
+    <time_frame>Up to Day 191 (7 days after booster vaccination on Day 184)</time_frame>
+    <description>Solicited local AEs are pre-defined local (at the injection site) AEs for which participants are specifically asked and which are noted by participants in their reactogenicity diary for 7 days post booster vaccination. Solicited local AEs are: injection site pain/tenderness, erythema, swelling at the vaccination.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with Solicited Systemic AEs for 7 Days Post-booster Vaccination</measure>
+    <time_frame>Up to Day 191 (7 days after booster vaccination on Day 184)</time_frame>
+    <description>Participants will be instructed on how to note signs and symptoms in the diary on a daily basis for 7 days post-booster vaccination (day of vaccination and the subsequent 7 days) for the following solicited systemic AEs: fatigue, headache, nausea, and myalgia.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with Unsolicited AEs for 28 Days Post-booster Vaccination</measure>
+    <time_frame>Up to Day 212 (28 days after booster Vaccination on Day 184)</time_frame>
+    <description>Unsolicited AEs are all AEs for which the participant is not specifically questioned in the participant's reactogenicity diary.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Number of Participants with MAAEs Until 6 Months Post-booster Vaccination</measure>
+    <time_frame>Up to Day 366 (6 months after booster vaccination on Day 184)</time_frame>
+    <description>MAAEs are defined as AEs with medically-attended visits including hospital, emergency room, urgent care clinic, or other visits to or from medical personnel for any reason. Routine study visits will not be considered medically-attended visits. New onset of chronic diseases will be collected as part of the MAAEs.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Serological Response to Post-booster Vaccination Measured by Binding (S-ELISA and/or Equivalent Assay) Antibody Titers</measure>
+    <time_frame>Days 184, 198 and 366</time_frame>
+    <description>Serological response to vaccination measured by binding (S-ELISA and/or equivalent assay) antibody titers will be reported.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Groups 1, 2 and 3: Serological Response to Post-booster Vaccination Measured by Neutralizing (VNA) Antibody Titers</measure>
+    <time_frame>Days 184, 198 and 366</time_frame>
+    <description>Serological response to vaccination measured by neutralizing (VNA) antibody titers will be reported.</description>
+  </secondary_outcome>
+  <number_of_arms>6</number_of_arms>
+  <enrollment type="Actual">304</enrollment>
+  <condition>Coronavirus Disease-2019 (COVID-19) Prevention</condition>
+  <arm_group>
+    <arm_group_label>Group 1: Ad26.COV2.S Dose Level 1 (Lower Volume): 1-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 1-dose of Ad26.COV2.S at dose level 1 on Day 1 and placebo on Day 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination. Participants will receive booster vaccination at dose level 1 on Day 184.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 2: Ad26.COV2.S Dose Level 2: 1-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 1-dose of Ad26.COV2.S at dose level 2 on Day 1 and placebo on Day 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination. Participants will receive booster vaccination at dose level 1 on Day 184.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 3: Ad26.COV2.S Dose Level 3: 1-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 1-dose of Ad26.COV2.S at dose level 3 on Day 1 and placebo on Day 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination. Participants will receive booster vaccination at dose level 1 on Day 184.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 4: Ad26.COV2.S Dose Level 1: 2-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 2-dose of Ad26.COV2.S at dose level 1 on Day 1 and 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 5: Ad26.COV2.S Dose Level 2: 2-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 2-doses of Ad26.COV2.S at dose level 2 on Day 1 and Day 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 6: Ad26.COV2.S Dose Level 3: 2-Dose Regimen</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive 2-doses of Ad26.COV2.S at dose level 3 on Day 1 and Day 57. Participants will be unblinded to the primary vaccination regimen at 6 months after the first vaccination.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Ad26.COV2.S</intervention_name>
+    <description>Ad26.COV2.S will be administered as intramuscular (IM) injection.</description>
+    <arm_group_label>Group 1: Ad26.COV2.S Dose Level 1 (Lower Volume): 1-Dose Regimen</arm_group_label>
+    <arm_group_label>Group 2: Ad26.COV2.S Dose Level 2: 1-Dose Regimen</arm_group_label>
+    <arm_group_label>Group 3: Ad26.COV2.S Dose Level 3: 1-Dose Regimen</arm_group_label>
+    <arm_group_label>Group 4: Ad26.COV2.S Dose Level 1: 2-Dose Regimen</arm_group_label>
+    <arm_group_label>Group 5: Ad26.COV2.S Dose Level 2: 2-Dose Regimen</arm_group_label>
+    <arm_group_label>Group 6: Ad26.COV2.S Dose Level 3: 2-Dose Regimen</arm_group_label>
+    <other_name>Ad26COVS1, VAC31518, JNJ-78436735</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Participant's age is 12 to 17 years of age at the time of first vaccination&#xD;
+&#xD;
+          -  Participant must be healthy, in the investigator's clinical judgement, as confirmed by&#xD;
+             medical history, physical examination, and vital signs performed at screening, and&#xD;
+             must not have comorbidities related to an increased risk of severe coronavirus&#xD;
+             disease-2019 (COVID-19)&#xD;
+&#xD;
+          -  Participant agrees to not donate bone marrow, blood, and blood products from the first&#xD;
+             study vaccine administration until 3 months after receiving the last dose of study&#xD;
+             vaccine&#xD;
+&#xD;
+          -  Participant and/or parent(s)/legal guardian(s) are available and willing to&#xD;
+             participate for the duration of the study visits and follow-up&#xD;
+&#xD;
+          -  Each participant or participant's parent(s)/legal guardian(s) must have access to a&#xD;
+             consistent means of contact either by telephone contact or email/computer&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Participant has a history of malignancy, bone marrow transplant, or solid organ&#xD;
+             transplant within 5 years before screening&#xD;
+&#xD;
+          -  Participant has a known or suspected allergy, history of anaphylaxis, or other serious&#xD;
+             adverse reactions, related to vaccines or their excipients (including specifically the&#xD;
+             excipients of the study vaccine)&#xD;
+&#xD;
+          -  Use of systemic corticosteroids at an immunosuppressive dose (treatment duration more&#xD;
+             than 14 days for one course or recurrent use) within 6 months before administration of&#xD;
+             study vaccine and during the study&#xD;
+&#xD;
+          -  Participants with a history of illness or with an ongoing illness that, in the opinion&#xD;
+             of the investigator, may pose additional risk to the participant if he/she&#xD;
+             participates in the study&#xD;
+&#xD;
+          -  Any serious, chronic, or progressive disease (example: diabetes, cardiac disease,&#xD;
+             hepatic disease, progressive neurological disease or seizure disorder; autoimmune&#xD;
+             disease, acquired immunodeficiency syndrome [AIDS] infection, blood dyscrasias,&#xD;
+             bleeding diathesis, signs of cardiac or renal failure, or severe malnutrition)&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>12 Years</minimum_age>
+    <maximum_age>17 Years</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Janssen Vaccines &amp; Prevention B.V. Clinical Trial</last_name>
+    <role>Study Director</role>
+    <affiliation>Janssen Vaccines &amp; Prevention B.V.</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>CIPREC</name>
+      <address>
+        <city>Buenos Aires</city>
+        <zip>C1119ACN</zip>
+        <country>Argentina</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Hospital de Ninos de Cordoba</name>
+      <address>
+        <city>Córdoba</city>
+        <zip>5000</zip>
+        <country>Argentina</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Hospital del Niño Jesús</name>
+      <address>
+        <city>San Miguel de Tucumán</city>
+        <zip>4000</zip>
+        <country>Argentina</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Universidade Federal De Minas Gerais - Hospital das Clínicas</name>
+      <address>
+        <city>Belo Horizonte</city>
+        <zip>30130-100</zip>
+        <country>Brazil</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Santa Casa de Misericordia de Belo Horizonte</name>
+      <address>
+        <city>Belo Horizonte</city>
+        <zip>30150-221</zip>
+        <country>Brazil</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Hospital das Clínicas da Faculdade de Medicina de RPUSP - HCRP</name>
+      <address>
+        <city>Ribeirão Preto</city>
+        <zip>14051-140</zip>
+        <country>Brazil</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>CPQuali Pesquisa Clinica LTDA ME</name>
+      <address>
+        <city>São Paulo</city>
+        <zip>01228-000</zip>
+        <country>Brazil</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Sri ramchandra Medical College &amp; Research Institute</name>
+      <address>
+        <city>Chennai</city>
+        <zip>600116</zip>
+        <country>India</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>JSS Hospital</name>
+      <address>
+        <city>Mysore</city>
+        <zip>570004</zip>
+        <country>India</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Supe Heart And Diabetes Hospital and Research Center</name>
+      <address>
+        <city>Nashik</city>
+        <zip>0422002</zip>
+        <country>India</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>BAPS Pramukhswami Hospital</name>
+      <address>
+        <city>Surat</city>
+        <zip>395009</zip>
+        <country>India</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>CAIMED Investigacion en salud S.A de C.V.</name>
+      <address>
+        <city>Ciudad de Mexico</city>
+        <zip>06760</zip>
+        <country>Mexico</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Hospital Universitario 'Dr. Jose Eleuterio Gonzalez'</name>
+      <address>
+        <city>Monterrey</city>
+        <zip>64460</zip>
+        <country>Mexico</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Ndlovu Elandsdoorn Site</name>
+      <address>
+        <city>Dennilton</city>
+        <zip>0485</zip>
+        <country>South Africa</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Shandukani Research Centre</name>
+      <address>
+        <city>Johannesburg</city>
+        <zip>2001</zip>
+        <country>South Africa</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Setshaba Research Centre</name>
+      <address>
+        <city>Soshanguve</city>
+        <zip>152</zip>
+        <country>South Africa</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Perinatal HIV Research Unit, Chris Hani Baragwanath Hospital</name>
+      <address>
+        <city>Soweto</city>
+        <zip>1864</zip>
+        <country>South Africa</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Witwatersrand - Helen Joseph Hospital - Themba Lethu Hiv Research Centre</name>
+      <address>
+        <city>Westdene Johannesburg Gauteng</city>
+        <zip>2092</zip>
+        <country>South Africa</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Argentina</country>
+    <country>Brazil</country>
+    <country>India</country>
+    <country>Mexico</country>
+    <country>South Africa</country>
+  </location_countries>
+  <removed_countries>
+    <country>Colombia</country>
+    <country>Philippines</country>
+    <country>Thailand</country>
+    <country>Turkey</country>
+  </removed_countries>
+  <verification_date>May 2023</verification_date>
+  <study_first_submitted>August 9, 2021</study_first_submitted>
+  <study_first_submitted_qc>August 9, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 16, 2021</study_first_posted>
+  <last_update_submitted>May 2, 2023</last_update_submitted>
+  <last_update_submitted_qc>May 2, 2023</last_update_submitted_qc>
+  <last_update_posted type="Actual">May 6, 2023</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>COVID-19</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>The data sharing policy of the Janssen Pharmaceutical Companies of Johnson &amp; Johnson is available at www.janssen.com/clinical-trials/transparency. As noted on this site, requests for access to the study data can be submitted through Yale Open Data Access (YODA) Project site at yoda.yale.edu</ipd_description>
+    <ipd_url>https://www.janssen.com/clinical-trials/transparency</ipd_url>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+
