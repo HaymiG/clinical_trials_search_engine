@@ -49,7 +49,7 @@ IR-System/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ir-clinical-trials.git
+git clone https://github.com/HaymiG/clinical_trials_search_engine.git
 cd ir-clinical-trials
 ```
 
@@ -93,7 +93,7 @@ Then open your browser at `http://127.0.0.1:5000`
 
 ---
 
-##  Example Query
+## Example Query
 
 Search: `aerobic exercise covid`
 
@@ -104,6 +104,3 @@ Returns ranked clinical trials with similarity scores and per-term breakdown sho
 ## Dataset
 
 Documents are sourced from [ClinicalTrials.gov](https://clinicaltrials.gov/) in XML format. Each file corresponds to one registered clinical study.
-
----
-
